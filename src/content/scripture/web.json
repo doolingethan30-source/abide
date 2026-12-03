@@ -1,0 +1,675 @@
+{
+  "translation": "WEB",
+  "name": "World English Bible",
+  "notice": "The World English Bible is in the public domain.",
+  "passages": {
+    "phil_4_6_7": {
+      "ref": "Philippians 4:6–7",
+      "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus."
+    },
+    "jas_4_8": {
+      "ref": "James 4:8",
+      "text": "Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded."
+    },
+    "eph_6_10_11": {
+      "ref": "Ephesians 6:10–11",
+      "text": "Finally, be strong in the Lord, and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the wiles of the devil."
+    },
+    "matt_11_28": {
+      "ref": "Matthew 11:28",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.”"
+    },
+    "cor2_12_9": {
+      "ref": "2 Corinthians 12:9",
+      "text": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me."
+    },
+    "ps_34_18": {
+      "ref": "Psalm 34:18",
+      "text": "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit."
+    },
+    "ps_139_14": {
+      "ref": "Psalm 139:14",
+      "text": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well."
+    },
+    "cor1_6_19_20": {
+      "ref": "1 Corinthians 6:19–20",
+      "text": "Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought with a price. Therefore glorify God in your body and in your spirit, which are God’s."
+    },
+    "ps_37_4": {
+      "ref": "Psalm 37:4",
+      "text": "Also delight yourself in Yahweh, and he will give you the desires of your heart."
+    },
+    "cor1_13_4_7": {
+      "ref": "1 Corinthians 13:4–7",
+      "text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things."
+    },
+    "song_2_7": {
+      "ref": "Song of Songs 2:7",
+      "text": "I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up, nor awaken love, until it so desires."
+    },
+    "ps_127_1": {
+      "ref": "Psalm 127:1",
+      "text": "Unless Yahweh builds the house, they who build it labor in vain. Unless Yahweh watches over the city, the watchman guards it in vain."
+    },
+    "eccl_4_12": {
+      "ref": "Ecclesiastes 4:12",
+      "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken."
+    },
+    "rom_8_1": {
+      "ref": "Romans 8:1",
+      "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit."
+    },
+    "cor1_10_13": {
+      "ref": "1 Corinthians 10:13",
+      "text": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it."
+    },
+    "gal_5_22_23": {
+      "ref": "Galatians 5:22–23",
+      "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law."
+    },
+    "isa_40_31": {
+      "ref": "Isaiah 40:31",
+      "text": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
+    },
+    "ps_27_14": {
+      "ref": "Psalm 27:14",
+      "text": "Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh."
+    },
+    "ps_13_5_6": {
+      "ref": "Psalm 13:5–6",
+      "text": "But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me."
+    },
+    "lam_3_22_23": {
+      "ref": "Lamentations 3:22–23",
+      "text": "It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail. They are new every morning. Great is your faithfulness."
+    },
+    "ps_46_10": {
+      "ref": "Psalm 46:10",
+      "text": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.”"
+    },
+    "ps_46_1": {
+      "ref": "Psalm 46:1",
+      "text": "God is our refuge and strength, a very present help in trouble."
+    },
+    "ps_23_1_3": {
+      "ref": "Psalm 23:1–3",
+      "text": "Yahweh is my shepherd: I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake."
+    },
+    "ps_16_11": {
+      "ref": "Psalm 16:11",
+      "text": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
+    },
+    "ps_62_1_2": {
+      "ref": "Psalm 62:1–2",
+      "text": "My soul rests in God alone. My salvation is from him. He alone is my rock, my salvation, and my fortress. I will never be greatly shaken."
+    },
+    "ps_91_1_2": {
+      "ref": "Psalm 91:1–2",
+      "text": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of Yahweh, “He is my refuge and my fortress; my God, in whom I trust.”"
+    },
+    "ps_121_1_2": {
+      "ref": "Psalm 121:1–2",
+      "text": "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth."
+    },
+    "ps_55_22": {
+      "ref": "Psalm 55:22",
+      "text": "Cast your burden on Yahweh and he will sustain you. He will never allow the righteous to be moved."
+    },
+    "ps_73_26": {
+      "ref": "Psalm 73:26",
+      "text": "My flesh and my heart fails, but God is the strength of my heart and my portion forever."
+    },
+    "ps_4_8": {
+      "ref": "Psalm 4:8",
+      "text": "In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety."
+    },
+    "ps_27_1": {
+      "ref": "Psalm 27:1",
+      "text": "Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?"
+    },
+    "ps_63_1": {
+      "ref": "Psalm 63:1",
+      "text": "God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water."
+    },
+    "ps_118_24": {
+      "ref": "Psalm 118:24",
+      "text": "This is the day that Yahweh has made. We will rejoice and be glad in it!"
+    },
+    "ps_145_18": {
+      "ref": "Psalm 145:18",
+      "text": "Yahweh is near to all those who call on him, to all who call on him in truth."
+    },
+    "ps_147_3": {
+      "ref": "Psalm 147:3",
+      "text": "He heals the broken in heart, and binds up their wounds."
+    },
+    "ps_30_5": {
+      "ref": "Psalm 30:5",
+      "text": "For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning."
+    },
+    "ps_100_4": {
+      "ref": "Psalm 100:4",
+      "text": "Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name."
+    },
+    "ps_28_7": {
+      "ref": "Psalm 28:7",
+      "text": "Yahweh is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him."
+    },
+    "ps_42_11": {
+      "ref": "Psalm 42:11",
+      "text": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him, the saving help of my countenance, and my God."
+    },
+    "ps_51_10": {
+      "ref": "Psalm 51:10",
+      "text": "Create in me a clean heart, O God. Renew a right spirit within me."
+    },
+    "ps_119_105": {
+      "ref": "Psalm 119:105",
+      "text": "Your word is a lamp to my feet, and a light for my path."
+    },
+    "prov_3_5_6": {
+      "ref": "Proverbs 3:5–6",
+      "text": "Trust in Yahweh with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight."
+    },
+    "prov_31_25": {
+      "ref": "Proverbs 31:25",
+      "text": "Strength and dignity are her clothing. She laughs at the time to come."
+    },
+    "isa_26_3": {
+      "ref": "Isaiah 26:3",
+      "text": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you."
+    },
+    "isa_40_29": {
+      "ref": "Isaiah 40:29",
+      "text": "He gives power to the weak. He increases the strength of him who has no might."
+    },
+    "isa_41_10": {
+      "ref": "Isaiah 41:10",
+      "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness."
+    },
+    "isa_43_1_2": {
+      "ref": "Isaiah 43:1–2",
+      "text": "But now Yahweh who created you, Jacob, and he who formed you, Israel, says: “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine. When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.”"
+    },
+    "isa_43_19": {
+      "ref": "Isaiah 43:19",
+      "text": "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert."
+    },
+    "isa_30_15": {
+      "ref": "Isaiah 30:15",
+      "text": "For thus said the Lord Yahweh, the Holy One of Israel, “You will be saved in returning and rest. Your strength will be in quietness and in confidence.” You refused."
+    },
+    "jer_29_11": {
+      "ref": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you,” says Yahweh, “thoughts of peace, and not of evil, to give you hope and a future."
+    },
+    "jer_31_3": {
+      "ref": "Jeremiah 31:3",
+      "text": "Yahweh appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness.”"
+    },
+    "zeph_3_17": {
+      "ref": "Zephaniah 3:17",
+      "text": "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."
+    },
+    "neh_8_10": {
+      "ref": "Nehemiah 8:10",
+      "text": "Then he said to them, “Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don’t be grieved, for the joy of Yahweh is your strength.”"
+    },
+    "exod_14_14": {
+      "ref": "Exodus 14:14",
+      "text": "“Yahweh will fight for you, and you shall be still.”"
+    },
+    "deut_31_8": {
+      "ref": "Deuteronomy 31:8",
+      "text": "“Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”"
+    },
+    "matt_6_34": {
+      "ref": "Matthew 6:34",
+      "text": "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."
+    },
+    "matt_11_29_30": {
+      "ref": "Matthew 11:29–30",
+      "text": "“Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”"
+    },
+    "john_14_27": {
+      "ref": "John 14:27",
+      "text": "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful."
+    },
+    "john_15_4_5": {
+      "ref": "John 15:4–5",
+      "text": "Remain in me, and I in you. As the branch can’t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me. I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing."
+    },
+    "john_16_33": {
+      "ref": "John 16:33",
+      "text": "“I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”"
+    },
+    "rom_8_26": {
+      "ref": "Romans 8:26",
+      "text": "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered."
+    },
+    "rom_8_28": {
+      "ref": "Romans 8:28",
+      "text": "We know that all things work together for good for those who love God, for those who are called according to his purpose."
+    },
+    "rom_8_38_39": {
+      "ref": "Romans 8:38–39",
+      "text": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord."
+    },
+    "rom_15_13": {
+      "ref": "Romans 15:13",
+      "text": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit."
+    },
+    "cor2_4_16": {
+      "ref": "2 Corinthians 4:16",
+      "text": "Therefore we don’t faint, but though our outward man is decaying, yet our inward man is renewed day by day."
+    },
+    "cor2_5_17": {
+      "ref": "2 Corinthians 5:17",
+      "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
+    },
+    "gal_6_9": {
+      "ref": "Galatians 6:9",
+      "text": "Let’s not be weary in doing good, for we will reap in due season, if we don’t give up."
+    },
+    "eph_2_10": {
+      "ref": "Ephesians 2:10",
+      "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them."
+    },
+    "eph_3_20": {
+      "ref": "Ephesians 3:20",
+      "text": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us."
+    },
+    "phil_1_6": {
+      "ref": "Philippians 1:6",
+      "text": "Being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ."
+    },
+    "phil_4_13": {
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through Christ, who strengthens me."
+    },
+    "col_3_12": {
+      "ref": "Colossians 3:12",
+      "text": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance."
+    },
+    "col_3_23": {
+      "ref": "Colossians 3:23",
+      "text": "And whatever you do, work heartily, as for the Lord, and not for men."
+    },
+    "thess1_5_16_18": {
+      "ref": "1 Thessalonians 5:16–18",
+      "text": "Always rejoice. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you."
+    },
+    "tim2_1_7": {
+      "ref": "2 Timothy 1:7",
+      "text": "For God didn’t give us a spirit of fear, but of power, love, and self-control."
+    },
+    "heb_4_16": {
+      "ref": "Hebrews 4:16",
+      "text": "Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need."
+    },
+    "jas_1_5": {
+      "ref": "James 1:5",
+      "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him."
+    },
+    "pet1_5_7": {
+      "ref": "1 Peter 5:7",
+      "text": "Casting all your worries on him, because he cares for you."
+    },
+    "john1_1_9": {
+      "ref": "1 John 1:9",
+      "text": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+    },
+    "john1_4_18": {
+      "ref": "1 John 4:18",
+      "text": "There is no fear in love; but perfect love casts out fear, because fear has punishment. He who fears is not made perfect in love."
+    },
+    "ps_3_3": {
+      "ref": "Psalm 3:3",
+      "text": "But you, Yahweh, are a shield around me, my glory, and the one who lifts up my head."
+    },
+    "ps_16_6": {
+      "ref": "Psalm 16:6",
+      "text": "The lines have fallen to me in pleasant places. Yes, I have a good inheritance."
+    },
+    "ps_61_2": {
+      "ref": "Psalm 61:2",
+      "text": "From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I."
+    },
+    "sam1_16_7": {
+      "ref": "1 Samuel 16:7",
+      "text": "But Yahweh said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart.”"
+    },
+    "prov_4_23": {
+      "ref": "Proverbs 4:23",
+      "text": "Keep your heart with all diligence, for out of it is the wellspring of life."
+    },
+    "ecc_3_1": {
+      "ref": "Ecclesiastes 3:1",
+      "text": "For everything there is a season, and a time for every purpose under heaven."
+    },
+    "song_8_7": {
+      "ref": "Song of Songs 8:7",
+      "text": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned."
+    },
+    "amos_3_3": {
+      "ref": "Amos 3:3",
+      "text": "Do two walk together, unless they have agreed?"
+    },
+    "gen_2_24": {
+      "ref": "Genesis 2:24",
+      "text": "Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh."
+    },
+    "rom_12_10": {
+      "ref": "Romans 12:10",
+      "text": "In love of the brothers be tenderly affectionate to one another; in honor preferring one another."
+    },
+    "gal_6_2": {
+      "ref": "Galatians 6:2",
+      "text": "Bear one another’s burdens, and so fulfill the law of Christ."
+    },
+    "eph_4_2_3": {
+      "ref": "Ephesians 4:2–3",
+      "text": "With all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace."
+    },
+    "eph_4_26": {
+      "ref": "Ephesians 4:26",
+      "text": "“Be angry, and don’t sin.” Don’t let the sun go down on your wrath."
+    },
+    "phil_2_3_4": {
+      "ref": "Philippians 2:3–4",
+      "text": "Doing nothing through rivalry or through conceit, but in humility, each counting others better than himself; each of you not just looking to his own things, but each of you also to the things of others."
+    },
+    "phil_4_11": {
+      "ref": "Philippians 4:11",
+      "text": "Not that I speak because of lack, for I have learned in whatever state I am, to be content in it."
+    },
+    "col_3_13_14": {
+      "ref": "Colossians 3:13–14",
+      "text": "Bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do. Above all these things, walk in love, which is the bond of perfection."
+    },
+    "jas_1_19": {
+      "ref": "James 1:19",
+      "text": "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger."
+    },
+    "ps_139_13": {
+      "ref": "Psalm 139:13",
+      "text": "For you formed my inmost being. You knit me together in my mother’s womb."
+    },
+    "ps_139_16": {
+      "ref": "Psalm 139:16",
+      "text": "Your eyes saw my body. In your book they were all written, the days that were ordained for me, when as yet there were none of them."
+    },
+    "ps_127_3": {
+      "ref": "Psalm 127:3",
+      "text": "Behold, children are a heritage of Yahweh. The fruit of the womb is his reward."
+    },
+    "ps_22_9_10": {
+      "ref": "Psalm 22:9–10",
+      "text": "But you brought me out of the womb. You made me trust while at my mother’s breasts. I was thrown on you from my mother’s womb. You are my God since my mother bore me."
+    },
+    "isa_40_11": {
+      "ref": "Isaiah 40:11",
+      "text": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young."
+    },
+    "isa_66_13": {
+      "ref": "Isaiah 66:13",
+      "text": "“As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”"
+    },
+    "isa_46_4": {
+      "ref": "Isaiah 46:4",
+      "text": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver."
+    },
+    "isa_49_15": {
+      "ref": "Isaiah 49:15",
+      "text": "“Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you!”"
+    },
+    "sam1_1_27": {
+      "ref": "1 Samuel 1:27",
+      "text": "I prayed for this child, and Yahweh has given me my petition which I asked of him."
+    },
+    "luke_1_45": {
+      "ref": "Luke 1:45",
+      "text": "“Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!”"
+    },
+    "ps_92_14": {
+      "ref": "Psalm 92:14",
+      "text": "They will still produce fruit in old age. They will be full of sap and green."
+    },
+    "ps_71_18": {
+      "ref": "Psalm 71:18",
+      "text": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come."
+    },
+    "ps_90_12": {
+      "ref": "Psalm 90:12",
+      "text": "So teach us to count our days, that we may gain a heart of wisdom."
+    },
+    "ps_131_2": {
+      "ref": "Psalm 131:2",
+      "text": "Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me."
+    },
+    "ps_56_3": {
+      "ref": "Psalm 56:3",
+      "text": "When I am afraid, I will put my trust in you."
+    },
+    "ps_94_19": {
+      "ref": "Psalm 94:19",
+      "text": "In the multitude of my thoughts within me, your comforts delight my soul."
+    },
+    "prov_16_32": {
+      "ref": "Proverbs 16:32",
+      "text": "One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city."
+    },
+    "eph_5_25": {
+      "ref": "Ephesians 5:25",
+      "text": "Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it."
+    },
+    "col_3_19": {
+      "ref": "Colossians 3:19",
+      "text": "Husbands, love your wives, and don’t be bitter against them."
+    },
+    "ps_13_1_2": {
+      "ref": "Psalm 13:1–2",
+      "text": "How long, Yahweh? Will you forget me forever? How long will you hide your face from me? How long shall I take counsel in my soul, having sorrow in my heart every day? How long shall my enemy triumph over me?"
+    },
+    "rev_21_4": {
+      "ref": "Revelation 21:4",
+      "text": "“He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
+    },
+    "luke_12_7": {
+      "ref": "Luke 12:7",
+      "text": "But the very hairs of your head are all counted. Therefore don’t be afraid. You are of more value than many sparrows."
+    },
+    "matt_5_4": {
+      "ref": "Matthew 5:4",
+      "text": "Blessed are those who mourn, for they shall be comforted."
+    },
+    "ps_18_2": {
+      "ref": "Psalm 18:2",
+      "text": "Yahweh is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower."
+    },
+    "isa_54_10": {
+      "ref": "Isaiah 54:10",
+      "text": "“For the mountains may depart, and the hills be removed; but my loving kindness will not depart from you, and my covenant of peace will not be removed,” says Yahweh who has mercy on you."
+    },
+    "pet1_5_10": {
+      "ref": "1 Peter 5:10",
+      "text": "But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you."
+    },
+    "thess2_3_16": {
+      "ref": "2 Thessalonians 3:16",
+      "text": "Now may the Lord of peace himself give you peace at all times in all ways. The Lord be with you all."
+    },
+    "ps_32_8": {
+      "ref": "Psalm 32:8",
+      "text": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you."
+    },
+    "isa_58_11": {
+      "ref": "Isaiah 58:11",
+      "text": "And Yahweh will guide you continually, satisfy your soul in dry places, and make your bones strong. You will be like a watered garden, and like a spring of water whose waters don’t fail."
+    },
+    "ps_68_19": {
+      "ref": "Psalm 68:19",
+      "text": "Blessed be the Lord, who daily bears our burdens, even the God who is our salvation."
+    },
+    "gen_2_1_3": {
+      "ref": "Genesis 2:1–3",
+      "text": "The heavens, the earth, and all their vast array were finished. On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done. God blessed the seventh day, and made it holy, because he rested in it from all his work of creation which he had done."
+    },
+    "mark_6_30_32": {
+      "ref": "Mark 6:30–32",
+      "text": "The apostles gathered themselves together to Jesus, and they told him all things, whatever they had done, and whatever they had taught. He said to them, “You come apart into a deserted place, and rest awhile.” For there were many coming and going, and they had no leisure so much as to eat. They went away in the boat to a deserted place by themselves."
+    },
+    "ps_23_1_6": {
+      "ref": "Psalm 23:1–6",
+      "text": "Yahweh is my shepherd: I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake. Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me. You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over. Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in Yahweh’s house forever."
+    },
+    "kgs1_19_4_8": {
+      "ref": "1 Kings 19:4–8",
+      "text": "But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree. Then he requested for himself that he might die, and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers.” He lay down and slept under a juniper tree; and behold, an angel touched him, and said to him, “Arise and eat!” He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again. Yahweh’s angel came again the second time, and touched him, and said, “Arise and eat, because the journey is too great for you.” He arose, and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, God’s Mountain."
+    },
+    "matt_11_28_30": {
+      "ref": "Matthew 11:28–30",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”"
+    },
+    "matt_6_25_34": {
+      "ref": "Matthew 6:25–34",
+      "text": "Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear. Isn’t life more than food, and the body more than clothing? See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they? “Which of you, by being anxious, can add one moment to his lifespan? Why are you anxious about clothing? Consider the lilies of the field, how they grow. They don’t toil, neither do they spin, yet I tell you that even Solomon in all his glory was not dressed like one of these. But if God so clothes the grass of the field, which today exists, and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith? “Therefore don’t be anxious, saying, ‘What will we eat?’, ‘What will we drink?’ or, ‘With what will we be clothed?’ For the Gentiles seek after all these things; for your heavenly Father knows that you need all these things. But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.””"
+    },
+    "phil_4_4_9": {
+      "ref": "Philippians 4:4–9",
+      "text": "Rejoice in the Lord always! Again I will say, “Rejoice!” Let your gentleness be known to all men. The Lord is at hand. In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus. Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is any praise, think about these things. The things which you learned, received, heard, and saw in me: do these things, and the God of peace will be with you."
+    },
+    "ps_46_1_11": {
+      "ref": "Psalm 46:1–11",
+      "text": "God is our refuge and strength, a very present help in trouble. Therefore we won’t be afraid, though the earth changes, though the mountains are shaken into the heart of the seas; though its waters roar and are troubled, though the mountains tremble with their swelling. There is a river, the streams of which make the city of God glad, the holy place of the tents of the Most High. God is within her. She shall not be moved. God will help her at dawn. The nations raged. The kingdoms were moved. He lifted his voice and the earth melted. Yahweh of Armies is with us. The God of Jacob is our refuge. Come, see Yahweh’s works, what desolations he has made in the earth. He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire. “Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.” Yahweh of Armies is with us. The God of Jacob is our refuge."
+    },
+    "pet1_5_6_11": {
+      "ref": "1 Peter 5:6–11",
+      "text": "Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time, casting all your worries on him, because he cares for you. Be sober and self-controlled. Be watchful. Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour. Withstand him steadfast in your faith, knowing that your brothers who are in the world are undergoing the same sufferings. But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you. To him be the glory and the power forever and ever. Amen."
+    },
+    "isa_26_3_4": {
+      "ref": "Isaiah 26:3–4",
+      "text": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you. Trust in Yahweh forever; for in Yah, Yahweh, is an everlasting Rock."
+    },
+    "john_14_25_27": {
+      "ref": "John 14:25–27",
+      "text": "I have said these things to you while still living with you. But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you. Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful."
+    },
+    "ps_4_1_8": {
+      "ref": "Psalm 4:1–8",
+      "text": "Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer. You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? But know that Yahweh has set apart for himself him who is godly: Yahweh will hear when I call to him. Stand in awe, and don’t sin. Search your own heart on your bed, and be still. Offer the sacrifices of righteousness. Put your trust in Yahweh. Many say, “Who will show us any good?” Yahweh, let the light of your face shine on us. You have put gladness in my heart, more than when their grain and their new wine are increased. In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety."
+    },
+    "ps_139_13_18": {
+      "ref": "Psalm 139:13–18",
+      "text": "For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well. My frame wasn’t hidden from you, when I was made in secret, woven together in the depths of the earth. Your eyes saw my body. In your book they were all written, the days that were ordained for me, when as yet there were none of them. How precious to me are your thoughts, God! How vast is their sum! If I would count them, they are more in number than the sand. When I wake up, I am still with you."
+    },
+    "gen_1_26_31": {
+      "ref": "Genesis 1:26–31",
+      "text": "God said, “Let’s make man in our image, after our likeness. Let them have dominion over the fish of the sea, and over the birds of the sky, and over the livestock, and over all the earth, and over every creeping thing that creeps on the earth.” God created man in his own image. In God’s image he created him; male and female he created them. God blessed them. God said to them, “Be fruitful, multiply, fill the earth, and subdue it. Have dominion over the fish of the sea, over the birds of the sky, and over every living thing that moves on the earth.” God said, “Behold, I have given you every herb yielding seed, which is on the surface of all the earth, and every tree, which bears fruit yielding seed. It will be your food. To every animal of the earth, and to every bird of the sky, and to everything that creeps on the earth, in which there is life, I have given every green herb for food;” and it was so. God saw everything that he had made, and, behold, it was very good. There was evening and there was morning, a sixth day."
+    },
+    "sam1_16_6_7": {
+      "ref": "1 Samuel 16:6–7",
+      "text": "When they had come, he looked at Eliab, and said, “Surely Yahweh’s anointed is before him.” But Yahweh said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart.”"
+    },
+    "eph_2_4_10": {
+      "ref": "Ephesians 2:4–10",
+      "text": "But God, being rich in mercy, for his great love with which he loved us, even when we were dead through our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him, and made us to sit with him in the heavenly places in Christ Jesus, that in the ages to come he might show the exceeding riches of his grace in kindness toward us in Christ Jesus; for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them."
+    },
+    "cor2_4_16_18": {
+      "ref": "2 Corinthians 4:16–18",
+      "text": "Therefore we don’t faint, but though our outward man is decaying, yet our inward man is renewed day by day. For our light affliction, which is for the moment, works for us more and more exceedingly an eternal weight of glory, while we don’t look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal."
+    },
+    "ps_13_1_6": {
+      "ref": "Psalm 13:1–6",
+      "text": "How long, Yahweh? Will you forget me forever? How long will you hide your face from me? How long shall I take counsel in my soul, having sorrow in my heart every day? How long shall my enemy triumph over me? Behold, and answer me, Yahweh, my God. Give light to my eyes, lest I sleep in death; lest my enemy say, “I have prevailed against him;” lest my adversaries rejoice when I fall. But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me."
+    },
+    "cor2_12_7_10": {
+      "ref": "2 Corinthians 12:7–10",
+      "text": "By reason of the exceeding greatness of the revelations, that I should not be exalted excessively, a thorn in the flesh was given to me: a messenger of Satan to torment me, that I should not be exalted excessively. Concerning this thing, I begged the Lord three times that it might depart from me. He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me. Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, and in distresses, for Christ’s sake. For when I am weak, then am I strong."
+    },
+    "isa_40_28_31": {
+      "ref": "Isaiah 40:28–31",
+      "text": "Haven’t you known? Haven’t you heard? The everlasting God, Yahweh, the Creator of the ends of the earth, doesn’t faint. He isn’t weary. His understanding is unsearchable. He gives power to the weak. He increases the strength of him who has no might. Even the youths faint and get weary, and the young men utterly fall; but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
+    },
+    "mark_5_25_34": {
+      "ref": "Mark 5:25–34",
+      "text": "A certain woman, who had a discharge of blood for twelve years, and had suffered many things by many physicians, and had spent all that she had, and was no better, but rather grew worse, having heard the things concerning Jesus, came up behind him in the crowd, and touched his clothes. For she said, “If I just touch his clothes, I will be made well.” Immediately the flow of her blood was dried up, and she felt in her body that she was healed of her affliction. Immediately Jesus, perceiving in himself that the power had gone out from him, turned around in the crowd, and asked, “Who touched my clothes?” His disciples said to him, “You see the multitude pressing against you, and you say, ‘Who touched me?’” He looked around to see her who had done this thing. But the woman, fearing and trembling, knowing what had been done to her, came and fell down before him, and told him all the truth. He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”"
+    },
+    "rom_8_18_28": {
+      "ref": "Romans 8:18–28",
+      "text": "For I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us. For the creation waits with eager expectation for the children of God to be revealed. For the creation was subjected to vanity, not of its own will, but because of him who subjected it, in hope that the creation itself also will be delivered from the bondage of decay into the liberty of the glory of the children of God. For we know that the whole creation groans and travails in pain together until now. Not only so, but ourselves also, who have the first fruits of the Spirit, even we ourselves groan within ourselves, waiting for adoption, the redemption of our body. For we were saved in hope, but hope that is seen is not hope. For who hopes for that which he sees? But if we hope for that which we don’t see, we wait for it with patience. In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered. He who searches the hearts knows what is on the Spirit’s mind, because he makes intercession for the saints according to God. We know that all things work together for good for those who love God, for those who are called according to his purpose."
+    },
+    "ps_73_23_26": {
+      "ref": "Psalm 73:23–26",
+      "text": "Nevertheless, I am continually with you. You have held my right hand. You will guide me with your counsel, and afterward receive me to glory. Whom do I have in heaven? There is no one on earth whom I desire besides you. My flesh and my heart fails, but God is the strength of my heart and my portion forever."
+    },
+    "rev_21_1_5": {
+      "ref": "Revelation 21:1–5",
+      "text": "I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more. I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband. I heard a loud voice out of heaven saying, “Behold, God’s dwelling is with people, and he will dwell with them, and they will be his people, and God himself will be with them as their God. He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.” He who sits on the throne said, “Behold, I am making all things new.” He said, “Write, for these words of God are faithful and true.”"
+    },
+    "sam1_1_9_18": {
+      "ref": "1 Samuel 1:9–18",
+      "text": "So Hannah rose up after they had finished eating and drinking in Shiloh. Now Eli the priest was sitting on his seat by the doorpost of Yahweh’s temple. She was in bitterness of soul, and prayed to Yahweh, weeping bitterly. She vowed a vow, and said, “Yahweh of Armies, if you will indeed look at the affliction of your servant and remember me, and not forget your servant, but will give to your servant a boy, then I will give him to Yahweh all the days of his life, and no razor shall come on his head.” As she continued praying before Yahweh, Eli saw her mouth. Now Hannah spoke in her heart. Only her lips moved, but her voice was not heard. Therefore Eli thought she was drunk. Eli said to her, “How long will you be drunk? Get rid of your wine!” Hannah answered, “No, my lord, I am a woman of a sorrowful spirit. I have not been drinking wine or strong drink, but I poured out my soul before Yahweh. Don’t consider your servant a wicked woman; for I have been speaking out of the abundance of my complaint and my provocation.” Then Eli answered, “Go in peace; and may the God of Israel grant your petition that you have asked of him.” She said, “Let your servant find favor in your sight.” So the woman went her way and ate; and her facial expression wasn’t sad any more."
+    },
+    "ps_27_7_14": {
+      "ref": "Psalm 27:7–14",
+      "text": "Hear, Yahweh, when I cry with my voice. Have mercy also on me, and answer me. When you said, “Seek my face,” my heart said to you, “I will seek your face, Yahweh.” Don’t hide your face from me. Don’t put your servant away in anger. You have been my help. Don’t abandon me, neither forsake me, God of my salvation. When my father and my mother forsake me, then Yahweh will take me up. Teach me your way, Yahweh. Lead me in a straight path, because of my enemies. Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty. I am still confident of this: I will see the goodness of Yahweh in the land of the living. Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh."
+    },
+    "lam_3_22_26": {
+      "ref": "Lamentations 3:22–26",
+      "text": "It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail. They are new every morning. Great is your faithfulness. “Yahweh is my portion,” says my soul. “Therefore I will hope in him.” Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh."
+    },
+    "ps_130_1_8": {
+      "ref": "Psalm 130:1–8",
+      "text": "Out of the depths I have cried to you, Yahweh. Lord, hear my voice. Let your ears be attentive to the voice of my petitions. If you, Yah, kept a record of sins, Lord, who could stand? But there is forgiveness with you, therefore you are feared. I wait for Yahweh. My soul waits. I hope in his word. My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning. Israel, hope in Yahweh, for there is loving kindness with Yahweh. Abundant redemption is with him. He will redeem Israel from all their sins."
+    },
+    "hab_3_17_19": {
+      "ref": "Habakkuk 3:17–19",
+      "text": "For though the fig tree doesn’t flourish, nor fruit be in the vines; the labor of the olive fails, the fields yield no food; the flocks are cut off from the fold, and there is no herd in the stalls: yet I will rejoice in Yahweh. I will be joyful in the God of my salvation! Yahweh, the Lord, is my strength. He makes my feet like deer’s feet, and enables me to go in high places."
+    },
+    "isa_40_10_11": {
+      "ref": "Isaiah 40:10–11",
+      "text": "Behold, the Lord Yahweh will come as a mighty one, and his arm will rule for him. Behold, his reward is with him, and his recompense before him. He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young."
+    },
+    "ps_131_1_3": {
+      "ref": "Psalm 131:1–3",
+      "text": "Yahweh, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me. Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me. Israel, hope in Yahweh, from this time forward and forever more."
+    },
+    "isa_49_13_16": {
+      "ref": "Isaiah 49:13–16",
+      "text": "Sing, heavens, and be joyful, earth! Break out into singing, mountains, for Yahweh has comforted his people, and will have compassion on his afflicted. But Zion said, “Yahweh has forsaken me, and the Lord has forgotten me.” “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.”"
+    },
+    "luke_2_15_19": {
+      "ref": "Luke 2:15–19",
+      "text": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.” They came with haste, and found both Mary and Joseph, and the baby was lying in the feeding trough. When they saw it, they publicized widely the saying which was spoken to them about this child. All who heard it wondered at the things which were spoken to them by the shepherds. But Mary kept all these sayings, pondering them in her heart."
+    },
+    "ps_121_1_8": {
+      "ref": "Psalm 121:1–8",
+      "text": "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth. He will not allow your foot to be moved. He who keeps you will not slumber. Behold, he who keeps Israel will neither slumber nor sleep. Yahweh is your keeper. Yahweh is your shade on your right hand. The sun will not harm you by day, nor the moon by night. Yahweh will keep you from all evil. He will keep your soul. Yahweh will keep your going out and your coming in, from this time forward, and forever more."
+    },
+    "isa_66_12_13": {
+      "ref": "Isaiah 66:12–13",
+      "text": "For Yahweh says, “Behold, I will extend peace to her like a river, and the glory of the nations like an overflowing stream; and you will nurse. You will be carried on her side, and will be dandled on her knees. As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”"
+    },
+    "lam_3_22_24": {
+      "ref": "Lamentations 3:22–24",
+      "text": "It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail. They are new every morning. Great is your faithfulness. “Yahweh is my portion,” says my soul. “Therefore I will hope in him.”"
+    },
+    "ecc_3_1_8": {
+      "ref": "Ecclesiastes 3:1–8",
+      "text": "For everything there is a season, and a time for every purpose under heaven: a time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted; a time to kill, and a time to heal; a time to break down, and a time to build up; a time to weep, and a time to laugh; a time to mourn, and a time to dance; a time to cast away stones, and a time to gather stones together; a time to embrace, and a time to refrain from embracing; a time to seek, and a time to lose; a time to keep, and a time to cast away; a time to tear, and a time to sew; a time to keep silence, and a time to speak; a time to love, and a time to hate; a time for war, and a time for peace."
+    },
+    "isa_46_3_4": {
+      "ref": "Isaiah 46:3–4",
+      "text": "“Listen to me, house of Jacob, and all the remnant of the house of Israel, that have been carried from their birth, that have been carried from the womb. Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.”"
+    },
+    "ps_92_12_15": {
+      "ref": "Psalm 92:12–15",
+      "text": "The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon. They are planted in Yahweh’s house. They will flourish in our God’s courts. They will still produce fruit in old age. They will be full of sap and green, to show that Yahweh is upright. He is my rock, and there is no unrighteousness in him."
+    },
+    "isa_43_18_19": {
+      "ref": "Isaiah 43:18–19",
+      "text": "“Don’t remember the former things, and don’t consider the things of old. Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.”"
+    }
+  }
+}

@@ -1,0 +1,1826 @@
+{
+ "version": 4,
+ "note": "Pick by the user's current phase (from Abide's predictions); rotate without repeats until every message in that phase has been used. cycle_days assume a 28-day cycle. Version 4: rewritten to 182 clearer messages.",
+ "notifications": [
+  {
+   "id": "MEN-001",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Rest counts",
+   "body": "Resting today isn’t falling behind. It’s part of looking after yourself.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-002",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Come and rest",
+   "body": "Jesus invites the tired to come to Him for rest. That includes today’s tired you.",
+   "bible_ref": "Matthew 11:28"
+  },
+  {
+   "id": "MEN-003",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Slow is fine",
+   "body": "Do the one thing that matters most today and let the rest wait.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-004",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Warm and cosy",
+   "body": "A hot water bottle, a cup of tea and an early night. Small comforts help more than you think.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-005",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Strength for the tired",
+   "body": "He gives strength to the weary. You don’t have to find it all by yourself.",
+   "bible_ref": "Isaiah 40:29"
+  },
+  {
+   "id": "MEN-006",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Be kind to you",
+   "body": "Talk to yourself today the way you’d talk to a friend who isn’t feeling great.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-007",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Eat something good",
+   "body": "Low on energy? A proper meal with some iron, like beans, spinach or red meat, can help.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-008",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Quiet waters",
+   "body": "He leads you beside still waters. Let today be a little quieter.",
+   "bible_ref": "Psalm 23:2"
+  },
+  {
+   "id": "MEN-009",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Gentle movement",
+   "body": "A short walk or a few stretches can ease that heavy feeling. Only if you feel up to it.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-010",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Enough for today",
+   "body": "His grace is enough for you, especially on the days you feel weak.",
+   "bible_ref": "2 Corinthians 12:9"
+  },
+  {
+   "id": "MEN-011",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Cancel the guilt",
+   "body": "Saying no to plans so you can rest is a perfectly good decision.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-012",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Drink some water",
+   "body": "Tiredness and headaches often ease with a glass of water. Have one now?",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-013",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Early night?",
+   "body": "Your body is doing a lot of work this week. An early night is a gift to tomorrow’s you.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-014",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "A quiet place",
+   "body": "Jesus told His friends to come away to a quiet place and rest a while. You can too.",
+   "bible_ref": "Mark 6:31"
+  },
+  {
+   "id": "MEN-015",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "It’s your period week",
+   "body": "Your period may be here. Heat, rest and something comforting: you’ve earned all three.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-016",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "Cramps today?",
+   "body": "Try heat on your tummy, a gentle stretch and some water. If pain stops your day, see a doctor.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-017",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "A fresh start",
+   "body": "Day 1 of a new cycle. Whatever last month was like, this is a clean page.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-018",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "You’re not lazy",
+   "body": "Low energy right now is normal. Doing less this week is wisdom, not weakness.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-019",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "He stays close",
+   "body": "The Lord is close to the brokenhearted. On heavy days, He stays near.",
+   "bible_ref": "Psalm 34:18"
+  },
+  {
+   "id": "MEN-020",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Encouragement",
+   "title": "One small thing",
+   "body": "Make your bed, open a window, drink some water. One small win counts today.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-021",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Today’s forecast",
+   "body": "Cloudy, with a strong chance of blankets. Snacks expected by the afternoon.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-022",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Dress code",
+   "body": "Today’s dress code: soft, stretchy and comfortable. Jeans are optional.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-023",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Official notice",
+   "body": "You are hereby excused from being productive this evening. Signed, Abide.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-024",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Couch status",
+   "body": "The couch has been told. It’s ready when you are.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-025",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Snack report",
+   "body": "A snack is not a failure. It’s a strategy.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-026",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Hot water bottle",
+   "body": "Your hot water bottle called. It misses you.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-027",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Blanket burrito",
+   "body": "Wrapping yourself up like a burrito is a valid way to spend an evening.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-028",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Chocolate fact",
+   "body": "Dark chocolate has a little magnesium. That’s our story and we’re sticking to it.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-029",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Plans cancelled",
+   "body": "Plans cancelled? Your pyjamas are delighted.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-030",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Nap check",
+   "body": "If you can nap today, take it. Naps are basically tiny holidays.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-031",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Tea time",
+   "body": "Put the kettle on. Some problems look smaller after a cup of tea.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-032",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Comfort series",
+   "body": "Rewatching your favourite series for the fifth time is self-care. Officially.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-033",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Low battery mode",
+   "body": "You’re on low battery mode this week. Close a few apps and recharge.",
+   "bible_ref": null
+  },
+  {
+   "id": "MEN-034",
+   "phase": "menstrual",
+   "phase_label": "Menstrual",
+   "cycle_days": "1–5",
+   "category": "Joke & smile",
+   "title": "Thank the sofa",
+   "body": "The sofa has seen you through a lot. Give it a thank-you sit tonight.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-001",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "New mercies",
+   "body": "His mercies are new every morning. Today is a fresh start.",
+   "bible_ref": "Lamentations 3:22-23"
+  },
+  {
+   "id": "FOL-002",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Energy’s coming back",
+   "body": "Lots of women feel more energy around now. Is there something you’ve been putting off?",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-003",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Start something",
+   "body": "A good week to start the thing you keep thinking about. Just the first small step.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-004",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "A new thing",
+   "body": "God is doing a new thing. Keep an eye out for it today.",
+   "bible_ref": "Isaiah 43:19"
+  },
+  {
+   "id": "FOL-005",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Plan the week",
+   "body": "Five minutes planning your week now can save you a lot of stress later.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-006",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Try a workout",
+   "body": "Feeling stronger? Today’s workout in Abide takes about 20 minutes. No gym needed.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-007",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Learn something",
+   "body": "Your focus is often sharper around now. Read, learn or try something new.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-008",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Still in progress",
+   "body": "He who began a good work in you will finish it. Being a work in progress is okay.",
+   "bible_ref": "Philippians 1:6"
+  },
+  {
+   "id": "FOL-009",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Call a friend",
+   "body": "Send a message to someone you haven’t spoken to in a while. It might make their day.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-010",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Fill your plate",
+   "body": "Veg, protein and whole grains help you make the most of this energy.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-011",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Be strong",
+   "body": "Be strong and courageous. God is with you wherever you go today.",
+   "bible_ref": "Joshua 1:9"
+  },
+  {
+   "id": "FOL-012",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Tidy one corner",
+   "body": "Pick one drawer, one shelf or one corner. You’ll feel lighter afterwards.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-013",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Say yes",
+   "body": "If something fun comes up this week, think about saying yes.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-014",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Dream a little",
+   "body": "What would you love to do this year? Write one idea down today.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-015",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "This is the day",
+   "body": "This is the day the Lord has made. Look for one good thing in it.",
+   "bible_ref": "Psalm 118:24"
+  },
+  {
+   "id": "FOL-016",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Get outside",
+   "body": "Ten minutes of daylight and fresh air can lift your mood and help you sleep tonight.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-017",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "With your whole heart",
+   "body": "Whatever you do today, do it with your whole heart, as for the Lord.",
+   "bible_ref": "Colossians 3:23"
+  },
+  {
+   "id": "FOL-018",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Ready for more",
+   "body": "In this part of your cycle, many women feel ready for harder workouts and new goals.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-019",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "After your period",
+   "body": "Your period’s done. Many women feel lighter and brighter now. Enjoy it.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-020",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "One brave step",
+   "body": "Do one thing today that feels a little bit brave.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-021",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Pray it through",
+   "body": "Bring your plans to God before you start, and trust Him to guide your steps.",
+   "bible_ref": "Proverbs 3:5-6"
+  },
+  {
+   "id": "FOL-022",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Small wins",
+   "body": "Finished something today, even something small? That deserves a moment.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-023",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Kind words",
+   "body": "Kind words are like honey, sweet to the soul. Share some today.",
+   "bible_ref": "Proverbs 16:24"
+  },
+  {
+   "id": "FOL-024",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Strong body",
+   "body": "Strength exercises are good for your bones and your mood. Even a few squats count.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-025",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Use your gifts",
+   "body": "You have gifts other people need. Where could you use one today?",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-026",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Encouragement",
+   "title": "Keep it simple",
+   "body": "With more energy you may want to do everything. Pick the three that matter most.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-027",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Main character",
+   "body": "Today you’re the main character. Walk like there’s a soundtrack playing.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-028",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "To-do list",
+   "body": "Your to-do list is a little scared of you this week. As it should be.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-029",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Hydration station",
+   "body": "Water: like a smoothie, but with fewer ingredients. Have a glass.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-030",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Plant parent",
+   "body": "Water your plants today. And yourself. You’re both growing.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-031",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "New playlist",
+   "body": "Make a playlist for this week. Bonus points for one song you can’t help dancing to.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-032",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Coffee or tea?",
+   "body": "Coffee or tea, there’s no wrong answer. Unless it’s gone cold. Then make a new one.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-033",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Fresh sheets",
+   "body": "Fresh sheets tonight. Few things in life feel better.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-034",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Ideas incoming",
+   "body": "Ideas are arriving faster than you can write them down. Keep a notebook close.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-035",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Shoe check",
+   "body": "Your walking shoes have been waiting by the door. Take them out?",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-036",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Good light",
+   "body": "If the light is lovely today, take a photo. Future you will like it.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-037",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Spring clean",
+   "body": "Feel like clearing out a cupboard? Strike while the motivation is hot.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-038",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "New hobbies",
+   "body": "You may want to start three new hobbies today. Pick one. Maybe two.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-039",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Inbox goals",
+   "body": "Inbox zero is a myth. Fewer emails than yesterday is very achievable.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-040",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Smile at someone",
+   "body": "Smile at a stranger today. Worst case, they wonder what you know.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-041",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Dance break",
+   "body": "One song, kitchen dance floor, nobody watching. Go.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-042",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Breakfast win",
+   "body": "A good breakfast today is a gift from you now to you at 11 o’clock.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-043",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Productive mood",
+   "body": "Productive mood detected. Use it before it notices.",
+   "bible_ref": null
+  },
+  {
+   "id": "FOL-044",
+   "phase": "follicular",
+   "phase_label": "Follicular",
+   "cycle_days": "6–12",
+   "category": "Joke & smile",
+   "title": "Good hair day?",
+   "body": "If it’s a good hair day, go somewhere. Don’t waste it.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-001",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Let it shine",
+   "body": "You are the light of the world. Let your kindness shine today.",
+   "bible_ref": "Matthew 5:14"
+  },
+  {
+   "id": "OVU-002",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Reach out",
+   "body": "Many women feel more sociable around now. A good week for coffee with a friend.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-003",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Wonderfully made",
+   "body": "You are fearfully and wonderfully made. That’s true today and every day.",
+   "bible_ref": "Psalm 139:14"
+  },
+  {
+   "id": "OVU-004",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Speak up",
+   "body": "Something you want to say at work or at home? This is a good week to say it.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-005",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Love well",
+   "body": "Do everything in love today: the emails, the dishes, the conversations.",
+   "bible_ref": "1 Corinthians 16:14"
+  },
+  {
+   "id": "OVU-006",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Plan a date",
+   "body": "Plan something special with someone you love. It doesn’t have to cost much.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-007",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Your fertile window",
+   "body": "Your fertile window may be open now. Abide’s estimate is a guide, not a guarantee.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-008",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Around ovulation",
+   "body": "Around ovulation many women feel confident and warm. Enjoy it.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-009",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Encourage someone",
+   "body": "Send someone a message telling them what you appreciate about them.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-010",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Strength and dignity",
+   "body": "She is clothed with strength and dignity, and laughs at the days to come.",
+   "bible_ref": "Proverbs 31:25"
+  },
+  {
+   "id": "OVU-011",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "That conversation",
+   "body": "If there’s a hard conversation you’ve been avoiding, you may feel braver this week.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-012",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Notice how you feel",
+   "body": "Notice how you feel this week. Logging it helps Abide learn your patterns.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-013",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Be generous",
+   "body": "Buy someone a coffee, share your lunch or give a compliment. Generosity spreads.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-014",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Joy is strength",
+   "body": "The joy of the Lord is your strength. Find something to enjoy today.",
+   "bible_ref": "Nehemiah 8:10"
+  },
+  {
+   "id": "OVU-015",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Encouragement",
+   "title": "Use the energy",
+   "body": "Energy is high for many women now. Try the full workout, or dance around the lounge.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-016",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Confidence level",
+   "body": "Confidence level: walking into a room like you own the place. Politely.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-017",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Today’s compliment",
+   "body": "Today’s compliment: you’re doing better than you think. And nice outfit.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-018",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Social butterfly",
+   "body": "Your inner social butterfly wants to go out. Let her have some fun.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-019",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Mirror moment",
+   "body": "Look in the mirror and say one nice thing. Out loud. We’ll wait.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-020",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Main event",
+   "body": "Today you’re not the opening act. You’re the main event.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-021",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Glow report",
+   "body": "Glow report: radiant, with a high chance of compliments.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-022",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Group chat",
+   "body": "Bring the group chat back to life. Someone has to.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-023",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Bold lipstick",
+   "body": "Saving the bold lipstick for a special day? Today counts as special.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-024",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Charm alert",
+   "body": "Warning: charm levels are high. Please use them for good.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-025",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Brunch",
+   "body": "Brunch with friends counts as social, nutritional and emotional care.",
+   "bible_ref": null
+  },
+  {
+   "id": "OVU-026",
+   "phase": "ovulation",
+   "phase_label": "Ovulation",
+   "cycle_days": "13–16",
+   "category": "Joke & smile",
+   "title": "Walking sunshine",
+   "body": "You’re basically walking sunshine today. Wear sunscreen anyway.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-001",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Finish well",
+   "body": "A good week to finish what you’ve started, rather than starting something new.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-002",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Steady wins",
+   "body": "Steady and slow still gets there. Do today at your own pace.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-003",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Keep going",
+   "body": "Don’t grow tired of doing good. In time you’ll see the fruit.",
+   "bible_ref": "Galatians 6:9"
+  },
+  {
+   "id": "LUT-004",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Regular meals",
+   "body": "Eating every few hours, with some protein, can help keep your mood and energy steady.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-005",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Wind down",
+   "body": "Start winding down 30 minutes before bed tonight. Dim the lights and put the phone away.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-006",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Perfect peace",
+   "body": "He keeps in perfect peace those whose minds are fixed on Him.",
+   "bible_ref": "Isaiah 26:3"
+  },
+  {
+   "id": "LUT-007",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "A season for it",
+   "body": "There’s a time to push and a time to slow down. Listen for which one today is.",
+   "bible_ref": "Ecclesiastes 3:1"
+  },
+  {
+   "id": "LUT-008",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Walk it off",
+   "body": "A 20-minute walk can lift your mood and help you sleep. Try one today.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-009",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Write it down",
+   "body": "Mind feeling busy? Write three things down. It helps them stop going round and round.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-010",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Grace when you need it",
+   "body": "Come to God with confidence. You’ll find grace and help right when you need it.",
+   "bible_ref": "Hebrews 4:16"
+  },
+  {
+   "id": "LUT-011",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Cook extra",
+   "body": "Cook a little extra tonight. You’ll be glad of an easy meal later this week.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-012",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Fewer plans",
+   "body": "It’s okay to keep next week’s calendar a bit lighter.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-013",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Sleep matters",
+   "body": "Sleep can get lighter for some women around now. A cool, dark room really helps.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-014",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Before your period",
+   "body": "Your period is about a week away. Stock up on what you need now.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-015",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Normal cravings",
+   "body": "Cravings in the second half of your cycle are normal. Pair a treat with some protein.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-016",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Give it to Him",
+   "body": "Give Him whatever is weighing on you. He cares for you.",
+   "bible_ref": "1 Peter 5:7"
+  },
+  {
+   "id": "LUT-017",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Warm bowl",
+   "body": "Soup, stew or a warm bowl of oats: comforting and good for you.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-018",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Three good things",
+   "body": "Write down three things you’re thankful for today. It changes how a day feels.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-019",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Quiet strength",
+   "body": "In quietness and trust is your strength. You don’t have to be loud to be strong.",
+   "bible_ref": "Isaiah 30:15"
+  },
+  {
+   "id": "LUT-020",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Ask for help",
+   "body": "If you need a hand this week, ask. People like being asked.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-021",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Stretch tonight",
+   "body": "Five minutes of stretching before bed can help your body relax.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-022",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Sleep in peace",
+   "body": "In peace you can lie down and sleep, because He keeps you safe.",
+   "bible_ref": "Psalm 4:8"
+  },
+  {
+   "id": "LUT-023",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Earlier coffee",
+   "body": "If sleep is tricky, try having your last coffee before lunch.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-024",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Hope and patience",
+   "body": "Be joyful in hope, patient when it’s hard, and keep praying.",
+   "bible_ref": "Romans 12:12"
+  },
+  {
+   "id": "LUT-025",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Finish one thing",
+   "body": "Pick one half-finished job and finish it today. That feeling is worth it.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-026",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Encouragement",
+   "title": "Breath prayer",
+   "body": "Breathe in: “Lord, I trust You.” Breathe out: “I give You this day.”",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-027",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Cosy season",
+   "body": "It’s officially cosy season. Socks, tea and an early night.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-028",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Snack drawer",
+   "body": "The snack drawer called. It says you have excellent taste.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-029",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "A few pages",
+   "body": "Read a few pages of something you enjoy tonight. Emails don’t count.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-030",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Candle o’clock",
+   "body": "Light a candle and pretend you live in a cosy café. Free refills.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-031",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Introvert mode",
+   "body": "Introvert mode on. Recharging in progress.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-032",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Soup weather",
+   "body": "Every day is soup weather if you believe hard enough.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-033",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Fluffy socks",
+   "body": "Fluffy socks make any evening at least 20% better. Probably.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-034",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Bedtime hero",
+   "body": "Going to bed on time tonight? That’s heroic. Nobody will clap, but we will.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-035",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Bath night",
+   "body": "A warm bath, a good playlist and a closed door. Perfect.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-036",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Leftovers",
+   "body": "Leftovers are just dinner that already did the hard work.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-037",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Reply later",
+   "body": "Gentle reminder: you don’t have to reply to every message today.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-038",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Brain break",
+   "body": "A crossword, a puzzle or a colouring book. Your brain will thank you for the break.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-039",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Night in",
+   "body": "A night at home isn’t missing out. It’s choosing in.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-040",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Movie night",
+   "body": "Movie night tonight? Blanket required. Popcorn strongly advised.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-041",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Pyjamas at six",
+   "body": "Pyjamas at 6 p.m. isn’t giving up. It’s planning ahead.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-042",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Second cup",
+   "body": "Make tea for two: one for you now, and one for you in ten minutes.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-043",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Couch yoga",
+   "body": "Couch yoga is just lying down mindfully. It still counts.",
+   "bible_ref": null
+  },
+  {
+   "id": "LUT-044",
+   "phase": "luteal_early",
+   "phase_label": "Luteal",
+   "cycle_days": "17–23",
+   "category": "Joke & smile",
+   "title": "Slow Sunday",
+   "body": "Bring some slow Sunday energy into today, whatever day it is.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-001",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Be gentle today",
+   "body": "Feeling more sensitive than usual? That’s okay. Give yourself extra kindness today.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-002",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Feelings are real",
+   "body": "Big feelings aren’t a flaw. Notice them, name them and let them pass.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-003",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Peace for you",
+   "body": "Jesus gives a peace the world can’t give. Don’t let your heart be troubled.",
+   "bible_ref": "John 14:27"
+  },
+  {
+   "id": "PRE-004",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Pause first",
+   "body": "Feeling snappy? Take one slow breath before you answer. Then answer kindly.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-005",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Slow to anger",
+   "body": "Quick to listen, slow to speak, slow to anger. Easier said than done this week.",
+   "bible_ref": "James 1:19"
+  },
+  {
+   "id": "PRE-006",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Period soon",
+   "body": "Your period may start in the next few days. Pop the essentials in your bag.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-007",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "PMS is real",
+   "body": "PMS is real, and it isn’t your fault. If it’s severe, a doctor can help.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-008",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Sweet tooth",
+   "body": "Craving something sweet? Have it, with some nuts or yoghurt to keep you steady.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-009",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Lower the bar",
+   "body": "Lower the bar a little this week. Done is better than perfect.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-010",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "A quick sorry",
+   "body": "Snapped at someone? A quick sorry fixes more than you’d think.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-011",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Strength of my heart",
+   "body": "My body and heart may grow weak, but God is the strength of my heart.",
+   "bible_ref": "Psalm 73:26"
+  },
+  {
+   "id": "PRE-012",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Bed a bit earlier",
+   "body": "Go to bed a little earlier tonight. Everything feels easier after good sleep.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-013",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Feeling puffy?",
+   "body": "Feeling puffy? Less salt and more water can help.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-014",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Move gently",
+   "body": "Yoga, a slow walk or some stretching are kind choices this week.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-015",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Not alone",
+   "body": "Don’t be afraid. God is with you and will hold you up.",
+   "bible_ref": "Isaiah 41:10"
+  },
+  {
+   "id": "PRE-016",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Tell someone",
+   "body": "Tell someone you trust you’re having a hard week. You don’t have to explain it all.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-017",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Morning comes",
+   "body": "Weeping may stay for the night, but joy comes in the morning.",
+   "bible_ref": "Psalm 30:5"
+  },
+  {
+   "id": "PRE-018",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Be still",
+   "body": "The Lord will fight for you. You only need to be still.",
+   "bible_ref": "Exodus 14:14"
+  },
+  {
+   "id": "PRE-019",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Spot the pattern",
+   "body": "Logging your mood this week helps you spot patterns you can plan around.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-020",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Encouragement",
+   "title": "Almost there",
+   "body": "Hard days pass. You’ve been through this before, and you came through it.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-021",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Feeling it all",
+   "body": "Cried at an advert today? Completely normal. Pass the tissues.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-022",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Do not disturb",
+   "body": "Today is a do-not-disturb kind of day. It’s okay to put the sign up.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-023",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Chocolate plan",
+   "body": "Reaching for chocolate? May we suggest one calm, dignified piece. Or two.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-024",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Grumpy visitor",
+   "body": "The grumpy little monster is visiting. Feed her, let her nap, and she’ll leave.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-025",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Apology in advance",
+   "body": "Apologies in advance to anyone who chews loudly near you today.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-026",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Survival kit",
+   "body": "Survival kit: snacks, water, a cosy jumper and one good playlist. You’re ready.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-027",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Patience update",
+   "body": "Patience update: running low. Refilling with tea.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-028",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "A good cry",
+   "body": "A good cry is like a workout for the soul. You can cry and still be fine.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-029",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Grump forecast",
+   "body": "Grump forecast: mild, with clearing expected by the weekend.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-030",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Elastic waist",
+   "body": "Elastic waistbands were made for weeks like this. Be grateful for them.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-031",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Hug required",
+   "body": "Today requires at least one hug. A pet counts.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-032",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Snack talks",
+   "body": "You and the snack cupboard are in negotiations. We trust you.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-033",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Bed is calling",
+   "body": "Your bed has been asking about you all day.",
+   "bible_ref": null
+  },
+  {
+   "id": "PRE-034",
+   "phase": "luteal_late",
+   "phase_label": "Pre-period",
+   "cycle_days": "24–28",
+   "category": "Joke & smile",
+   "title": "Mood: complicated",
+   "body": "Mood: complicated. Plan: tea, blanket, early night.",
+   "bible_ref": null
+  }
+ ]
+}

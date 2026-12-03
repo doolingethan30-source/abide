@@ -1,0 +1,675 @@
+{
+  "translation": "BBE",
+  "name": "Bible in Basic English",
+  "notice": "The Bible in Basic English is in the public domain.",
+  "passages": {
+    "phil_4_6_7": {
+      "ref": "Philippians 4:6–7",
+      "text": "Have no cares; but in everything with prayer and praise put your requests before God. And the peace of God, which is deeper than all knowledge, will keep your hearts and minds in Christ Jesus."
+    },
+    "jas_4_8": {
+      "ref": "James 4:8",
+      "text": "Come near to God and he will come near to you. Make your hands clean, you evil-doers; put away deceit from your hearts, you false in mind."
+    },
+    "eph_6_10_11": {
+      "ref": "Ephesians 6:10–11",
+      "text": "Lastly, be strong in the Lord, and in the strength of his power. Take up God's instruments of war, so that you may be able to keep your position against all the deceits of the Evil One."
+    },
+    "matt_11_28": {
+      "ref": "Matthew 11:28",
+      "text": "Come to me, all you who are troubled and weighted down with care, and I will give you rest."
+    },
+    "cor2_12_9": {
+      "ref": "2 Corinthians 12:9",
+      "text": "And he said to me, My grace is enough for you, for my power is made complete in what is feeble. Most gladly, then, will I take pride in my feeble body, so that the power of Christ may be on me."
+    },
+    "ps_34_18": {
+      "ref": "Psalm 34:18",
+      "text": "The Lord is near the broken-hearted; he is the saviour of those whose spirits are crushed down."
+    },
+    "ps_139_14": {
+      "ref": "Psalm 139:14",
+      "text": "I will give you praise, for I am strangely and delicately formed; your works are great wonders, and of this my soul is fully conscious."
+    },
+    "cor1_6_19_20": {
+      "ref": "1 Corinthians 6:19–20",
+      "text": "Or are you not conscious that your body is a house for the Holy Spirit which is in you, and which has been given to you by God? and you are not the owners of yourselves; For a payment has been made for you: let God be honoured in your body."
+    },
+    "ps_37_4": {
+      "ref": "Psalm 37:4",
+      "text": "So will your delight be in the Lord, and he will give you your heart's desires."
+    },
+    "cor1_13_4_7": {
+      "ref": "1 Corinthians 13:4–7",
+      "text": "Love is never tired of waiting; love is kind; love has no envy; love has no high opinion of itself, love has no pride; Love's ways are ever fair, it takes no thought for itself; it is not quickly made angry, it takes no account of evil; It takes no pleasure in wrongdoing, but has joy in what is true; Love has the power of undergoing all things, having faith in all things, hoping all things."
+    },
+    "song_2_7": {
+      "ref": "Song of Songs 2:7",
+      "text": "I say to you, O daughters of Jerusalem, by the roes of the field, do not let love be moved till it is ready."
+    },
+    "ps_127_1": {
+      "ref": "Psalm 127:1",
+      "text": "If the Lord is not helping the builders, then the building of a house is to no purpose: if the Lord does not keep the town, the watchman keeps his watch for nothing."
+    },
+    "eccl_4_12": {
+      "ref": "Ecclesiastes 4:12",
+      "text": "And two attacked by one would be safe, and three cords twisted together are not quickly broken."
+    },
+    "rom_8_1": {
+      "ref": "Romans 8:1",
+      "text": "For this cause those who are in Christ Jesus will not be judged as sinners."
+    },
+    "cor1_10_13": {
+      "ref": "1 Corinthians 10:13",
+      "text": "You have been put to no test but such as is common to man: and God is true, who will not let any test come on you which you are not able to undergo; but he will make with the test a way out of it, so that you may be able to go through it."
+    },
+    "gal_5_22_23": {
+      "ref": "Galatians 5:22–23",
+      "text": "But the fruit of the Spirit is love, joy, peace, a quiet mind, kind acts, well-doing, faith, Gentle behaviour, control over desires: against such there is no law."
+    },
+    "isa_40_31": {
+      "ref": "Isaiah 40:31",
+      "text": "But those who are waiting for the Lord will have new strength; they will get wings like eagles: running, they will not be tired, and walking, they will have no weariness."
+    },
+    "ps_27_14": {
+      "ref": "Psalm 27:14",
+      "text": "Let your hope be in the Lord: take heart and be strong; yes, let your hope be in the Lord."
+    },
+    "ps_13_5_6": {
+      "ref": "Psalm 13:5–6",
+      "text": "But I have had faith in your mercy; my heart will be glad in your salvation. I will make a song to the Lord, because he has given me my reward."
+    },
+    "lam_3_22_23": {
+      "ref": "Lamentations 3:22–23",
+      "text": "It is through the Lord's love that we have not come to destruction, because his mercies have no limit. They are new every morning; great is your good faith."
+    },
+    "ps_46_10": {
+      "ref": "Psalm 46:10",
+      "text": "Be at peace in the knowledge that I am God: I will be lifted up among the nations, I will be honoured through all the earth."
+    },
+    "ps_46_1": {
+      "ref": "Psalm 46:1",
+      "text": "God is our harbour and our strength, a very present help in trouble."
+    },
+    "ps_23_1_3": {
+      "ref": "Psalm 23:1–3",
+      "text": "The Lord takes care of me as his sheep; I will not be without any good thing. He makes a resting-place for me in the green fields: he is my guide by the quiet waters. He gives new life to my soul: he is my guide in the ways of righteousness because of his name."
+    },
+    "ps_16_11": {
+      "ref": "Psalm 16:11",
+      "text": "You will make clear to me the way of life; where you are joy is complete; in your right hand there are pleasures for ever and ever."
+    },
+    "ps_62_1_2": {
+      "ref": "Psalm 62:1–2",
+      "text": "My soul, put all your faith in God; for from him comes my salvation. He only is my Rock and my salvation; he is my high tower; I will not be greatly moved."
+    },
+    "ps_91_1_2": {
+      "ref": "Psalm 91:1–2",
+      "text": "Happy is he whose resting-place is in the secret of the Lord, and under the shade of the wings of the Most High; Who says of the Lord, He is my safe place and my tower of strength: he is my God, in whom is my hope."
+    },
+    "ps_121_1_2": {
+      "ref": "Psalm 121:1–2",
+      "text": "My eyes are lifted up to the hills: O where will my help come from? Your help comes from the Lord, who made heaven and earth."
+    },
+    "ps_55_22": {
+      "ref": "Psalm 55:22",
+      "text": "Put your cares on the Lord, and he will be your support; he will not let the upright man be moved."
+    },
+    "ps_73_26": {
+      "ref": "Psalm 73:26",
+      "text": "My flesh and my heart are wasting away: but God is the Rock of my heart and my eternal heritage."
+    },
+    "ps_4_8": {
+      "ref": "Psalm 4:8",
+      "text": "I will take my rest on my bed in peace, because you only, Lord, keep me safe."
+    },
+    "ps_27_1": {
+      "ref": "Psalm 27:1",
+      "text": "The Lord is my light and my salvation; who is then a cause of fear to me? the Lord is the strength of my life; who is a danger to me?"
+    },
+    "ps_63_1": {
+      "ref": "Psalm 63:1",
+      "text": "O God, you are my God; early will I make my search for you: my soul is dry for need of you, my flesh is wasted with desire for you, as a dry and burning land where no water is."
+    },
+    "ps_118_24": {
+      "ref": "Psalm 118:24",
+      "text": "This is the day which the Lord has made; we will be full of joy and delight in it."
+    },
+    "ps_145_18": {
+      "ref": "Psalm 145:18",
+      "text": "The Lord is near all those who give honour to his name; even to all who give honour to him with true hearts."
+    },
+    "ps_147_3": {
+      "ref": "Psalm 147:3",
+      "text": "He makes the broken-hearted well, and puts oil on their wounds."
+    },
+    "ps_30_5": {
+      "ref": "Psalm 30:5",
+      "text": "For his wrath is only for a minute; in his grace there is life; weeping may be for a night, but joy comes in the morning."
+    },
+    "ps_100_4": {
+      "ref": "Psalm 100:4",
+      "text": "Come into his doors with joy, and into his house with praise; give him honour, blessing his name."
+    },
+    "ps_28_7": {
+      "ref": "Psalm 28:7",
+      "text": "The Lord is my strength and my breastplate, my heart had faith in him and I am helped; for this cause my heart is full of rapture, and I will give him praise in my song."
+    },
+    "ps_42_11": {
+      "ref": "Psalm 42:11",
+      "text": "Why are you crushed down, O my soul? and why are you troubled in me? put your hope in God; for I will again give him praise who is my help and my God."
+    },
+    "ps_51_10": {
+      "ref": "Psalm 51:10",
+      "text": "Make a clean heart in me, O God; give me a right spirit again."
+    },
+    "ps_119_105": {
+      "ref": "Psalm 119:105",
+      "text": "Your word is a light for my feet, ever shining on my way."
+    },
+    "prov_3_5_6": {
+      "ref": "Proverbs 3:5–6",
+      "text": "Put all your hope in God, not looking to your reason for support. In all your ways give ear to him, and he will make straight your footsteps."
+    },
+    "prov_31_25": {
+      "ref": "Proverbs 31:25",
+      "text": "Strength and self-respect are her clothing; she is facing the future with a smile."
+    },
+    "isa_26_3": {
+      "ref": "Isaiah 26:3",
+      "text": "The man whose heart is unmoved you will keep in peace, because his hope is in you."
+    },
+    "isa_40_29": {
+      "ref": "Isaiah 40:29",
+      "text": "He gives power to the feeble, increasing the strength of him who has no force."
+    },
+    "isa_41_10": {
+      "ref": "Isaiah 41:10",
+      "text": "Have no fear, for I am with you; do not be looking about in trouble, for I am your God; I will give you strength, yes, I will be your helper; yes, my true right hand will be your support."
+    },
+    "isa_43_1_2": {
+      "ref": "Isaiah 43:1–2",
+      "text": "But now, says the Lord your Maker, O Jacob, and your life-giver, O Israel: have no fear, for I have taken up your cause; naming you by your name, I have made you mine. When you go through the waters, I will be with you; and through the rivers, they will not go over you: when you go through the fire, you will not be burned; and the flame will have no power over you."
+    },
+    "isa_43_19": {
+      "ref": "Isaiah 43:19",
+      "text": "See, I am doing a new thing; now it is starting; will you not take note of it? I will even make a way in the waste land, and rivers in the dry country."
+    },
+    "isa_30_15": {
+      "ref": "Isaiah 30:15",
+      "text": "For the Lord, the Holy One of Israel, said, In quiet and rest is your salvation: peace and hope are your strength: but you would not have it so."
+    },
+    "jer_29_11": {
+      "ref": "Jeremiah 29:11",
+      "text": "For I am conscious of my thoughts about you, says the Lord, thoughts of peace and not of evil, to give you hope at the end."
+    },
+    "jer_31_3": {
+      "ref": "Jeremiah 31:3",
+      "text": "From far away he saw the Lord: my love for you is an eternal love: so with mercy I have made you come with me."
+    },
+    "zeph_3_17": {
+      "ref": "Zephaniah 3:17",
+      "text": "The Lord your God is among you, as a strong saviour: he will be glad over you with joy, he will make his love new again, he will make a song of joy over you as in the time of a holy feast."
+    },
+    "neh_8_10": {
+      "ref": "Nehemiah 8:10",
+      "text": "Then he said to them, Go away now, and take the fat for your food and the sweet for your drink, and send some to him for whom nothing is made ready: for this day is holy to our Lord: and let there be no grief in your hearts; for the joy of the Lord is your strong place."
+    },
+    "exod_14_14": {
+      "ref": "Exodus 14:14",
+      "text": "The Lord will make war for you, you have only to keep quiet."
+    },
+    "deut_31_8": {
+      "ref": "Deuteronomy 31:8",
+      "text": "It is the Lord who goes before you; he will be with you, he will not take away his help from you or give you up: so have no fear."
+    },
+    "matt_6_34": {
+      "ref": "Matthew 6:34",
+      "text": "Then have no care for tomorrow: tomorrow will take care of itself. Take the trouble of the day as it comes."
+    },
+    "matt_11_29_30": {
+      "ref": "Matthew 11:29–30",
+      "text": "Take my yoke on you and become like me, for I am gentle and without pride, and you will have rest for your souls; For my yoke is good, and the weight I take up is not hard."
+    },
+    "john_14_27": {
+      "ref": "John 14:27",
+      "text": "May peace be with you; my peace I give to you: I give it not as the world gives. Let not your heart be troubled; let it be without fear."
+    },
+    "john_15_4_5": {
+      "ref": "John 15:4–5",
+      "text": "Be in me at all times as I am in you. As the branch is not able to give fruit of itself, if it is not still on the vine, so you are not able to do so if you are not in me. I am the vine, you are the branches: he who is in me at all times as I am in him, gives much fruit, because without me you are able to do nothing."
+    },
+    "john_16_33": {
+      "ref": "John 16:33",
+      "text": "I have said all these things to you so that in me you may have peace. In the world you have trouble: but take heart! I have overcome the world."
+    },
+    "rom_8_26": {
+      "ref": "Romans 8:26",
+      "text": "And in the same way the Spirit is a help to our feeble hearts: for we are not able to make prayer to God in the right way; but the Spirit puts our desires into words which are not in our power to say."
+    },
+    "rom_8_28": {
+      "ref": "Romans 8:28",
+      "text": "And we are conscious that all things are working together for good to those who have love for God, and have been marked out by his purpose."
+    },
+    "rom_8_38_39": {
+      "ref": "Romans 8:38–39",
+      "text": "For I am certain that not death, or life, or angels, or rulers, or things present, or things to come, or powers, Or things on high, or things under the earth, or anything which is made, will be able to come between us and the love of God which is in Christ Jesus our Lord."
+    },
+    "rom_15_13": {
+      "ref": "Romans 15:13",
+      "text": "Now may the God of hope make you full of joy and peace through faith, so that all hope may be yours in the power of the Holy Spirit."
+    },
+    "cor2_4_16": {
+      "ref": "2 Corinthians 4:16",
+      "text": "For which cause we do not give way to weariness; but though our outer man is getting feebler, our inner man is made new day by day."
+    },
+    "cor2_5_17": {
+      "ref": "2 Corinthians 5:17",
+      "text": "So if any man is in Christ, he is in a new world: the old things have come to an end; they have truly become new."
+    },
+    "gal_6_9": {
+      "ref": "Galatians 6:9",
+      "text": "And let us not get tired of well-doing; for at the right time we will get in the grain, if we do not give way to weariness."
+    },
+    "eph_2_10": {
+      "ref": "Ephesians 2:10",
+      "text": "For by his act we were given existence in Christ Jesus to do those good works which God before made ready for us so that we might do them."
+    },
+    "eph_3_20": {
+      "ref": "Ephesians 3:20",
+      "text": "Now to him who is able to do in full measure more than all our desires or thoughts, through the power which is working in us."
+    },
+    "phil_1_6": {
+      "ref": "Philippians 1:6",
+      "text": "For I am certain of this very thing, that he by whom the good work was started in you will make it complete till the day of Jesus Christ."
+    },
+    "phil_4_13": {
+      "ref": "Philippians 4:13",
+      "text": "I am able to do all things through him who gives me strength."
+    },
+    "col_3_12": {
+      "ref": "Colossians 3:12",
+      "text": "As saints of God, then, holy and dearly loved, let your behaviour be marked by pity and mercy, kind feeling, a low opinion of yourselves, gentle ways, and a power of undergoing all things."
+    },
+    "col_3_23": {
+      "ref": "Colossians 3:23",
+      "text": "Whatever you do, do it readily, as to the Lord and not to men."
+    },
+    "thess1_5_16_18": {
+      "ref": "1 Thessalonians 5:16–18",
+      "text": "Have joy at all times. Keep on with your prayers. In everything give praise: for this is the purpose of God in Christ Jesus for you."
+    },
+    "tim2_1_7": {
+      "ref": "2 Timothy 1:7",
+      "text": "For God did not give us a spirit of fear, but of power and of love and of self-control."
+    },
+    "heb_4_16": {
+      "ref": "Hebrews 4:16",
+      "text": "Then let us come near to the seat of grace without fear, so that mercy may be given to us, and we may get grace for our help in time of need."
+    },
+    "jas_1_5": {
+      "ref": "James 1:5",
+      "text": "But if any man among you is without wisdom, let him make his request to God, who gives freely to all without an unkind word, and it will be given to him."
+    },
+    "pet1_5_7": {
+      "ref": "1 Peter 5:7",
+      "text": "Putting all your troubles on him, for he takes care of you."
+    },
+    "john1_1_9": {
+      "ref": "1 John 1:9",
+      "text": "If we say openly that we have done wrong, he is upright and true to his word, giving us forgiveness of sins and making us clean from all evil."
+    },
+    "john1_4_18": {
+      "ref": "1 John 4:18",
+      "text": "There is no fear in love: true love has no room for fear, because where fear is, there is pain; and he who is not free from fear is not complete in love."
+    },
+    "ps_3_3": {
+      "ref": "Psalm 3:3",
+      "text": "But your strength, O Lord, is round me, you are my glory and the lifter up of my head."
+    },
+    "ps_16_6": {
+      "ref": "Psalm 16:6",
+      "text": "Fair are the places marked out for me; I have a noble heritage."
+    },
+    "ps_61_2": {
+      "ref": "Psalm 61:2",
+      "text": "From the end of the earth will I send up my cry to you, when my heart is overcome: take me to the rock which is over-high for me."
+    },
+    "sam1_16_7": {
+      "ref": "1 Samuel 16:7",
+      "text": "But the Lord said to Samuel, Do not take note of his face or how tall he is, because I will not have him: for the Lord's view is not man's; man takes note of the outer form, but the Lord sees the heart."
+    },
+    "prov_4_23": {
+      "ref": "Proverbs 4:23",
+      "text": "And keep watch over your heart with all care; so you will have life."
+    },
+    "ecc_3_1": {
+      "ref": "Ecclesiastes 3:1",
+      "text": "For everything there is a fixed time, and a time for every business under the sun."
+    },
+    "song_8_7": {
+      "ref": "Song of Songs 8:7",
+      "text": "Much water may not put out love, or the deep waters overcome it: if a man would give all the substance of his house for love, it would be judged a price not great enough."
+    },
+    "amos_3_3": {
+      "ref": "Amos 3:3",
+      "text": "Is it possible for two to go walking together, if not by agreement?"
+    },
+    "gen_2_24": {
+      "ref": "Genesis 2:24",
+      "text": "For this cause will a man go away from his father and his mother and be joined to his wife; and they will be one flesh."
+    },
+    "rom_12_10": {
+      "ref": "Romans 12:10",
+      "text": "Be kind to one another with a brother's love, putting others before yourselves in honour."
+    },
+    "gal_6_2": {
+      "ref": "Galatians 6:2",
+      "text": "Take on yourselves one another's troubles, and so keep the law of Christ."
+    },
+    "eph_4_2_3": {
+      "ref": "Ephesians 4:2–3",
+      "text": "With all gentle and quiet behaviour, taking whatever comes, putting up with one another in love; Taking care to keep the harmony of the Spirit in the yoke of peace."
+    },
+    "eph_4_26": {
+      "ref": "Ephesians 4:26",
+      "text": "Be angry without doing wrong; let not the sun go down on your wrath."
+    },
+    "phil_2_3_4": {
+      "ref": "Philippians 2:3–4",
+      "text": "Doing nothing through envy or through pride, but with low thoughts of self let everyone take others to be better than himself; Not looking everyone to his private good, but keeping in mind the things of others."
+    },
+    "phil_4_11": {
+      "ref": "Philippians 4:11",
+      "text": "But I will not say anything about my needs, for I am able, wherever I am, to be dependent on myself."
+    },
+    "col_3_13_14": {
+      "ref": "Colossians 3:13–14",
+      "text": "Being gentle to one another and having forgiveness for one another, if anyone has done wrong to his brother, even as the Lord had forgiveness for you: And more than all, have love; the only way in which you may be completely joined together."
+    },
+    "jas_1_19": {
+      "ref": "James 1:19",
+      "text": "You have knowledge of this, dear brothers. But let every man be quick in hearing, slow in words, slow to get angry."
+    },
+    "ps_139_13": {
+      "ref": "Psalm 139:13",
+      "text": "My flesh was made by you, and my parts joined together in my mother's body."
+    },
+    "ps_139_16": {
+      "ref": "Psalm 139:16",
+      "text": "Your eyes saw my unformed substance; in your book all my days were recorded, even those which were purposed before they had come into being."
+    },
+    "ps_127_3": {
+      "ref": "Psalm 127:3",
+      "text": "See, sons are a heritage from the Lord; the fruit of the body is his reward."
+    },
+    "ps_22_9_10": {
+      "ref": "Psalm 22:9–10",
+      "text": "But it was you who took care of me from the day of my birth: you gave me faith even from my mother's breasts. I was in your hands even before my birth; you are my God from the time when I was in my mother's body."
+    },
+    "isa_40_11": {
+      "ref": "Isaiah 40:11",
+      "text": "He will give food to his flock like a keeper of sheep; with his arm he will get it together, and will take up the lambs on his breast, gently guiding those which are with young."
+    },
+    "isa_66_13": {
+      "ref": "Isaiah 66:13",
+      "text": "As to one who is comforted by his mother, so will I give you comfort: and you will be comforted in Jerusalem."
+    },
+    "isa_46_4": {
+      "ref": "Isaiah 46:4",
+      "text": "Even when you are old I will be the same, and when you are grey-haired I will take care of you: I will still be responsible for what I made; yes, I will take you and keep you safe."
+    },
+    "isa_49_15": {
+      "ref": "Isaiah 49:15",
+      "text": "Will a woman give up the child at her breast, will she be without pity for the fruit of her body? yes, these may, but I will not let you go out of my memory."
+    },
+    "sam1_1_27": {
+      "ref": "1 Samuel 1:27",
+      "text": "My prayer was for this child; and the Lord has given him to me in answer to my request."
+    },
+    "luke_1_45": {
+      "ref": "Luke 1:45",
+      "text": "Happy will she be who had faith that the things which the Lord has said to her will be done."
+    },
+    "ps_92_14": {
+      "ref": "Psalm 92:14",
+      "text": "They will give fruit even when they are old; they will be fertile and full of growth."
+    },
+    "ps_71_18": {
+      "ref": "Psalm 71:18",
+      "text": "Now when I am old and grey-headed, O God, give me not up; till I have made clear your strength to this generation, and your power to all those to come."
+    },
+    "ps_90_12": {
+      "ref": "Psalm 90:12",
+      "text": "So give us knowledge of the number of our days, that we may get a heart of wisdom."
+    },
+    "ps_131_2": {
+      "ref": "Psalm 131:2",
+      "text": "See, I have made my soul calm and quiet, like a child on its mother's breast; my soul is like a child on its mother's breast."
+    },
+    "ps_56_3": {
+      "ref": "Psalm 56:3",
+      "text": "In the time of my fear, I will have faith in you."
+    },
+    "ps_94_19": {
+      "ref": "Psalm 94:19",
+      "text": "Among all my troubled thoughts, your comforts are the delight of my soul."
+    },
+    "prov_16_32": {
+      "ref": "Proverbs 16:32",
+      "text": "He who is slow to be angry is better than a man of war, and he who has control over his spirit than he who takes a town."
+    },
+    "eph_5_25": {
+      "ref": "Ephesians 5:25",
+      "text": "Husbands, have love for your wives, even as Christ had love for the church, and gave himself for it."
+    },
+    "col_3_19": {
+      "ref": "Colossians 3:19",
+      "text": "Husbands, have love for your wives, and be not bitter against them."
+    },
+    "ps_13_1_2": {
+      "ref": "Psalm 13:1–2",
+      "text": "Will you for ever put me out of your memory, O Lord? will your face for ever be turned away from me? How long is my soul to be in doubt, with sorrow in my heart all the day? how long will he who is against me be given power over me?"
+    },
+    "rev_21_4": {
+      "ref": "Revelation 21:4",
+      "text": "And he will put an end to all their weeping; and there will be no more death, or sorrow, or crying, or pain; for the first things have come to an end."
+    },
+    "luke_12_7": {
+      "ref": "Luke 12:7",
+      "text": "But even the hairs of your head are numbered. Have no fear: you are of more value than a flock of sparrows."
+    },
+    "matt_5_4": {
+      "ref": "Matthew 5:4",
+      "text": "Happy are those who are sad: for they will be comforted."
+    },
+    "ps_18_2": {
+      "ref": "Psalm 18:2",
+      "text": "The Lord is my Rock, my walled town, and my saviour; my God, my Rock, in him will I put my faith; my breastplate, and the horn of my salvation, and my high tower."
+    },
+    "isa_54_10": {
+      "ref": "Isaiah 54:10",
+      "text": "For the mountains may be taken away, and the hills be moved out of their places, but my love will not be taken from you, or my agreement of peace broken, says the Lord, who has had mercy on you."
+    },
+    "pet1_5_10": {
+      "ref": "1 Peter 5:10",
+      "text": "And after you have undergone pain for a little time, the God of all grace who has given you a part in his eternal glory through Christ Jesus, will himself give you strength and support, and make you complete in every good thing."
+    },
+    "thess2_3_16": {
+      "ref": "2 Thessalonians 3:16",
+      "text": "Now the Lord of peace himself give you peace at all times and in every way. May the Lord be with you all."
+    },
+    "ps_32_8": {
+      "ref": "Psalm 32:8",
+      "text": "I will give you knowledge, teaching you the way to go; my eye will be your guide."
+    },
+    "isa_58_11": {
+      "ref": "Isaiah 58:11",
+      "text": "And the Lord will be your guide at all times; in dry places he will give you water in full measure, and will make strong your bones; and you will be like a watered garden, and like an ever-flowing spring."
+    },
+    "ps_68_19": {
+      "ref": "Psalm 68:19",
+      "text": "Praise be to the Lord, who is our support day by day, even the God of our salvation."
+    },
+    "gen_2_1_3": {
+      "ref": "Genesis 2:1–3",
+      "text": "And the heaven and the earth and all things in them were complete. And on the seventh day God came to the end of all his work; and on the seventh day he took his rest from all the work which he had done. And God gave his blessing to the seventh day and made it holy: because on that day he took his rest from all the work which he had made and done."
+    },
+    "mark_6_30_32": {
+      "ref": "Mark 6:30–32",
+      "text": "And the twelve came together to Jesus; and they gave him an account of all the things they had done, and all they had been teaching. And he said to them, Come away by yourselves to a quiet place, and take a rest for a time. Because there were a great number coming and going, and they had no time even for food. And they went away in the boat to a waste place by themselves."
+    },
+    "ps_23_1_6": {
+      "ref": "Psalm 23:1–6",
+      "text": "The Lord takes care of me as his sheep; I will not be without any good thing. He makes a resting-place for me in the green fields: he is my guide by the quiet waters. He gives new life to my soul: he is my guide in the ways of righteousness because of his name. Yes, though I go through the valley of deep shade, I will have no fear of evil; for you are with me, your rod and your support are my comfort. You make ready a table for me in front of my haters: you put oil on my head; my cup is overflowing. Truly, blessing and mercy will be with me all the days of my life; and I will have a place in the house of the Lord all my days."
+    },
+    "kgs1_19_4_8": {
+      "ref": "1 Kings 19:4–8",
+      "text": "While he himself went a day's journey into the waste land, and took a seat under a broom-plant, desiring for himself only death; for he said, It is enough: now, O Lord, take away my life, for I am no better than my fathers. And stretching himself on the earth, he went to sleep under the broom-plant; but an angel, touching him, said to him, Get up and have some food. And looking up, he saw by his head a cake cooked on the stones and a bottle of water. So he took food and drink and went to sleep again. And the angel of the Lord came again a second time, and touching him said, Get up and have some food, or the journey will be overmuch for your strength. So he got up and took food and drink, and in the strength of that food he went on for forty days and nights, to Horeb, the mountain of God."
+    },
+    "matt_11_28_30": {
+      "ref": "Matthew 11:28–30",
+      "text": "Come to me, all you who are troubled and weighted down with care, and I will give you rest. Take my yoke on you and become like me, for I am gentle and without pride, and you will have rest for your souls; For my yoke is good, and the weight I take up is not hard."
+    },
+    "matt_6_25_34": {
+      "ref": "Matthew 6:25–34",
+      "text": "So I say to you, Take no thought for your life, about food or drink, or about clothing for your body. Is not life more than food, and the body more than its clothing? See the birds of heaven; they do not put seeds in the earth, they do not get in grain, or put it in store-houses; and your Father in heaven gives them food. Are you not of much more value than they? And which of you by taking thought is able to make himself a cubit taller? And why are you troubled about clothing? See the flowers of the field, how they come up; they do no work, they make no thread: But I say to you that even Solomon in all his glory was not clothed like one of these. But if God gives such clothing to the grass of the field, which is here today and tomorrow is put into the oven, will he not much more give you clothing, O you of little faith? Then do not be full of care, saying, What are we to have for food or drink? or, With what may we be clothed? Because the Gentiles go in search of all these things: for your Father in heaven has knowledge that you have need of all these things: But let your first care be for his kingdom and his righteousness; and all these other things will be given to you in addition. Then have no care for tomorrow: tomorrow will take care of itself. Take the trouble of the day as it comes."
+    },
+    "phil_4_4_9": {
+      "ref": "Philippians 4:4–9",
+      "text": "Be glad in the Lord at all times: again I say, Be glad. Let your gentle behaviour be clear to all men. The Lord is near. Have no cares; but in everything with prayer and praise put your requests before God. And the peace of God, which is deeper than all knowledge, will keep your hearts and minds in Christ Jesus. For the rest, my brothers, whatever things are true, whatever things have honour, whatever things are upright, whatever things are holy, whatever things are beautiful, whatever things are of value, if there is any virtue and if there is any praise, give thought to these things. The things which came to you by my teaching and preaching, and which you saw in me, these things do, and the God of peace will be with you."
+    },
+    "ps_46_1_11": {
+      "ref": "Psalm 46:1–11",
+      "text": "God is our harbour and our strength, a very present help in trouble. For this cause we will have no fear, even though the earth is changed, and though the mountains are moved in the heart of the sea; Though its waters are sounding and troubled, and though the mountains are shaking with their violent motion. There is a river whose streams make glad the resting-place of God, the holy place of the tents of the Most High. God has taken his place in her; she will not be moved: he will come to her help at the dawn of morning. The nations were angry, the kingdoms were moved; at the sound of his voice the earth became like wax. The Lord of armies is with us; the God of Jacob is our high tower. Come, see the works of the Lord, the destruction which he has made in the earth. He puts an end to wars over all the earth; by him the bow is broken, and the spear cut in two, and the carriage burned in the fire. Be at peace in the knowledge that I am God: I will be lifted up among the nations, I will be honoured through all the earth. The Lord of armies is with us; the God of Jacob is our high tower."
+    },
+    "pet1_5_6_11": {
+      "ref": "1 Peter 5:6–11",
+      "text": "For this cause make yourselves low under the strong hand of God, so that when the time comes you may be lifted up; Putting all your troubles on him, for he takes care of you. Be serious and keep watch; the Evil One, who is against you, goes about like a lion with open mouth in search of food; Do not give way to him but be strong in your faith, in the knowledge that your brothers who are in the world undergo the same troubles. And after you have undergone pain for a little time, the God of all grace who has given you a part in his eternal glory through Christ Jesus, will himself give you strength and support, and make you complete in every good thing; His is the power for ever. So be it."
+    },
+    "isa_26_3_4": {
+      "ref": "Isaiah 26:3–4",
+      "text": "The man whose heart is unmoved you will keep in peace, because his hope is in you. Let your hope be in the Lord for ever: for the Lord Jah is an unchanging Rock."
+    },
+    "john_14_25_27": {
+      "ref": "John 14:25–27",
+      "text": "I have said all this to you while I am still with you. But the Helper, the Holy Spirit, whom the Father will send in my name, will be your teacher in all things and will put you in mind of everything I have said to you. May peace be with you; my peace I give to you: I give it not as the world gives. Let not your heart be troubled; let it be without fear."
+    },
+    "ps_4_1_8": {
+      "ref": "Psalm 4:1–8",
+      "text": "Give answer to my cry, O God of my righteousness; make me free from my troubles; have mercy on me, and give ear to my prayer. O you sons of men, how long will you go on turning my glory into shame? how long will you give your love to foolish things, going after what is false? See how the Lord has made great his mercy for me; the Lord will give ear to my cry. Let there be fear in your hearts, and do no sin; have bitter feelings on your bed, but make no sound. Give the offerings of righteousness, and put your faith in the Lord. There are numbers who say, Who will do us any good? the light of his face has gone from us. Lord, you have put joy in my heart, more than they have when their grain and their wine are increased. I will take my rest on my bed in peace, because you only, Lord, keep me safe."
+    },
+    "ps_139_13_18": {
+      "ref": "Psalm 139:13–18",
+      "text": "My flesh was made by you, and my parts joined together in my mother's body. I will give you praise, for I am strangely and delicately formed; your works are great wonders, and of this my soul is fully conscious. My frame was not unseen by you when I was made secretly, and strangely formed in the lowest parts of the earth. Your eyes saw my unformed substance; in your book all my days were recorded, even those which were purposed before they had come into being. How dear are your thoughts to me, O God! how great is the number of them! If I made up their number, it would be more than the grains of sand; when I am awake, I am still with you."
+    },
+    "gen_1_26_31": {
+      "ref": "Genesis 1:26–31",
+      "text": "And God said, Let us make man in our image, like us: and let him have rule over the fish of the sea and over the birds of the air and over the cattle and over all the earth and over every living thing which goes flat on the earth. And God made man in his image, in the image of God he made him: male and female he made them. And God gave them his blessing and said to them, Be fertile and have increase, and make the earth full and be masters of it; be rulers over the fish of the sea and over the birds of the air and over every living thing moving on the earth. And God said, See, I have given you every plant producing seed, on the face of all the earth, and every tree which has fruit producing seed: they will be for your food: And to every beast of the earth and to every bird of the air and every living thing moving on the face of the earth I have given every green plant for food: and it was so. And God saw everything which he had made and it was very good. And there was evening and there was morning, the sixth day."
+    },
+    "sam1_16_6_7": {
+      "ref": "1 Samuel 16:6–7",
+      "text": "Now when they came, looking at Eliab, he said, Clearly the man of the Lord's selection is before him. But the Lord said to Samuel, Do not take note of his face or how tall he is, because I will not have him: for the Lord's view is not man's; man takes note of the outer form, but the Lord sees the heart."
+    },
+    "eph_2_4_10": {
+      "ref": "Ephesians 2:4–10",
+      "text": "But God, being full of mercy, through the great love which he had for us, Even when we were dead through our sins, gave us life together with Christ (by grace you have salvation), So that we came back from death with him, and are seated with him in the heavens, in Christ Jesus; That in the time to come he might make clear the full wealth of his grace in his mercy to us in Christ Jesus: Because by grace you have salvation through faith; and that not of yourselves: it is given by God: Not by works, so that no man may take glory to himself. For by his act we were given existence in Christ Jesus to do those good works which God before made ready for us so that we might do them."
+    },
+    "cor2_4_16_18": {
+      "ref": "2 Corinthians 4:16–18",
+      "text": "For which cause we do not give way to weariness; but though our outer man is getting feebler, our inner man is made new day by day. For our present trouble, which is only for a short time, is working out for us a much greater weight of glory; While our minds are not on the things which are seen, but on the things which are not seen: for the things which are seen are for a time; but the things which are not seen are eternal."
+    },
+    "ps_13_1_6": {
+      "ref": "Psalm 13:1–6",
+      "text": "Will you for ever put me out of your memory, O Lord? will your face for ever be turned away from me? How long is my soul to be in doubt, with sorrow in my heart all the day? how long will he who is against me be given power over me? Let my voice come before you, and give me an answer, O Lord my God; let your light be shining on me, so that the sleep of death may not overtake me; And he who is against me may not say, I have overcome him; and those who are troubling me may not be glad when I am moved. But I have had faith in your mercy; my heart will be glad in your salvation. I will make a song to the Lord, because he has given me my reward."
+    },
+    "cor2_12_7_10": {
+      "ref": "2 Corinthians 12:7–10",
+      "text": "And because the revelations were so very great, in order that I might not be overmuch lifted up, there was given to me a thorn in the flesh, one sent from Satan to give me pain. And about this thing I made request to the Lord three times that it might be taken away from me. And he said to me, My grace is enough for you, for my power is made complete in what is feeble. Most gladly, then, will I take pride in my feeble body, so that the power of Christ may be on me. So I take pleasure in being feeble, in unkind words, in needs, in cruel attacks, in troubles, on account of Christ: for when I am feeble, then am I strong."
+    },
+    "isa_40_28_31": {
+      "ref": "Isaiah 40:28–31",
+      "text": "Have you no knowledge of it? has it not come to your ears? The eternal God, the Lord, the Maker of the ends of the earth, is never feeble or tired; there is no searching out of his wisdom. He gives power to the feeble, increasing the strength of him who has no force. Even the young men will become feeble and tired, and the best of them will come to the end of his strength; But those who are waiting for the Lord will have new strength; they will get wings like eagles: running, they will not be tired, and walking, they will have no weariness."
+    },
+    "mark_5_25_34": {
+      "ref": "Mark 5:25–34",
+      "text": "And a woman, who had had a flow of blood for twelve years, And had undergone much at the hands of a number of medical men, and had given all she had, and was no better, but even worse, When she had news of the things which Jesus did, went among the people coming after him, and put her hand on his robe. For she said, If I may only put my hand on his robe, I will be made well. And straight away the fountain of her blood was stopped, and she had a feeling in her body that her disease had gone and she was well. And straight away Jesus was conscious that power had gone out of him; and, turning to the people, he said, Who was touching my robe? And his disciples said to him, You see the people round you on every side, and you say, Who was touching me? And on his looking round to see her who had done this thing, The woman, shaking with fear, conscious of what had been done to her, came and, falling on her face before him, gave him a true account of everything. And he said to her, Daughter, your faith has made you well; go in peace, and be free from your disease."
+    },
+    "rom_8_18_28": {
+      "ref": "Romans 8:18–28",
+      "text": "I am of the opinion that there is no comparison between the pain of this present time and the glory which we will see in the future. For the strong desire of every living thing is waiting for the revelation of the sons of God. For every living thing was put under the power of change, not by its desire, but by him who made it so, in hope That all living things will be made free from the power of death and will have a part with the free children of God in glory. For we are conscious that all living things are weeping and sorrowing in pain together till now. And not only so, but we who have the first fruits of the Spirit, even we have sorrow in our minds, waiting for the time when we will take our place as sons, that is, the salvation of our bodies. For our salvation is by hope: but hope which is seen is not hope: for who is hoping for what he sees? But if we have hope for that which we see not, then we will be able to go on waiting for it. And in the same way the Spirit is a help to our feeble hearts: for we are not able to make prayer to God in the right way; but the Spirit puts our desires into words which are not in our power to say; And he who is the searcher of hearts has knowledge of the mind of the Spirit, because he is making prayers for the saints in agreement with the mind of God. And we are conscious that all things are working together for good to those who have love for God, and have been marked out by his purpose."
+    },
+    "ps_73_23_26": {
+      "ref": "Psalm 73:23–26",
+      "text": "But still I am ever with you; you have taken me by my right hand. Your wisdom will be my guide, and later you will put me in a place of honour. Whom have I in heaven but you? and having you I have no desire for anything on earth. My flesh and my heart are wasting away: but God is the Rock of my heart and my eternal heritage."
+    },
+    "rev_21_1_5": {
+      "ref": "Revelation 21:1–5",
+      "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were gone; and there was no more sea. And I saw the holy town, new Jerusalem, coming down out of heaven from God, like a bride made beautiful for her husband. And there came to my ears a great voice out of the high seat, saying, See, the Tent of God is with men, and he will make his living-place with them, and they will be his people, and God himself will be with them, and be their God. And he will put an end to all their weeping; and there will be no more death, or sorrow, or crying, or pain; for the first things have come to an end. And he who is seated on the high seat said, See, I make all things new. And he said, Put it in the book; for these words are certain and true."
+    },
+    "sam1_1_9_18": {
+      "ref": "1 Samuel 1:9–18",
+      "text": "So after they had taken food and wine in the guest room, Hannah got up. Now Eli the priest was seated by the pillars of the doorway of the Temple of the Lord. And with grief in her soul, weeping bitterly, she made her prayer to the Lord. And she made an oath, and said, O Lord of armies, if you will truly take note of the sorrow of your servant, not turning away from me but keeping me in mind, and will give me a man-child, then I will give him to the Lord all the days of his life, and his hair will never be cut. Now while she was a long time in prayer before the Lord, Eli was watching her mouth. For Hannah's prayer came from her heart, and though her lips were moving she made no sound: so it seemed to Eli that she was overcome with wine. And Eli said to her, How long are you going to be the worse for drink? Put away the effects of your wine from you. And Hannah, answering him, said, No, my lord, I am a woman whose spirit is broken with sorrow: I have not taken wine or strong drink, but I have been opening my heart before the Lord. Do not take your servant to be a good-for-nothing woman: for my words have come from my stored-up sorrow and pain. Then Eli said to her, Go in peace: and may the God of Israel give you an answer to the prayer you have made to him. And she said, May your servant have grace in your eyes. So the woman went away, and took part in the feast, and her face was no longer sad."
+    },
+    "ps_27_7_14": {
+      "ref": "Psalm 27:7–14",
+      "text": "O Lord, let the voice of my cry come to your ears: have mercy on me, and give me an answer. When you said, Make search for my face, my heart said to you, For your face will I make my search. Let not your face be covered from me; do not put away your servant in wrath; you have been my help: do not give me up or take your support from me, O God of my salvation. When my father and my mother are turned away from me, then the Lord will be my support. Make your way clear to me, O Lord, guiding me by the right way, because of my haters. Do not give me into their hands, because false witnesses have come out against me, and men breathing destruction. I had almost given up my hope of seeing the blessing of the Lord in the land of the living. Let your hope be in the Lord: take heart and be strong; yes, let your hope be in the Lord."
+    },
+    "lam_3_22_26": {
+      "ref": "Lamentations 3:22–26",
+      "text": "It is through the Lord's love that we have not come to destruction, because his mercies have no limit. They are new every morning; great is your good faith. I said to myself, The Lord is my heritage; and because of this I will have hope in him. The Lord is good to those who are waiting for him, to the soul which is looking for him. It is good to go on hoping and quietly waiting for the salvation of the Lord."
+    },
+    "ps_130_1_8": {
+      "ref": "Psalm 130:1–8",
+      "text": "Out of the deep have I sent up my cry to you, O Lord. Lord, let my voice come before you: let your ears be awake to the voice of my prayer. O Jah, if you took note of every sin, who would go free? But there is forgiveness with you, so that you may be feared. I am waiting for the Lord, my soul is waiting for him, and my hope is in his word. My soul is watching for the Lord more than those who are watching for the morning; yes, more than the watchers for the morning. O Israel, have hope in the Lord; for with the Lord is mercy and full salvation. And he will make Israel free from all his sins."
+    },
+    "hab_3_17_19": {
+      "ref": "Habakkuk 3:17–19",
+      "text": "For though the fig-tree has no flowers, and there is no fruit on the vine, and work on the olive comes to nothing, and the fields give no food; and the flock is cut off from its resting-place, and there is no herd in the cattle-house: Still, I will be glad in the Lord, my joy will be in the God of my salvation. The Lord God is my strength, and he makes my feet like roes' feet, guiding me on my high places."
+    },
+    "isa_40_10_11": {
+      "ref": "Isaiah 40:10–11",
+      "text": "See, the Lord God will come as a strong one, ruling in power: see, those made free by him are with him, and those whom he has made safe go before him. He will give food to his flock like a keeper of sheep; with his arm he will get it together, and will take up the lambs on his breast, gently guiding those which are with young."
+    },
+    "ps_131_1_3": {
+      "ref": "Psalm 131:1–3",
+      "text": "Lord, there is no pride in my heart and my eyes are not lifted up; and I have not taken part in great undertakings, or in things over-hard for me. See, I have made my soul calm and quiet, like a child on its mother's breast; my soul is like a child on its mother's breast. O Israel, have hope in the Lord, from this time and for ever."
+    },
+    "isa_49_13_16": {
+      "ref": "Isaiah 49:13–16",
+      "text": "Let your voice be loud in song, O heavens; and be glad, O earth; make sounds of joy, O mountains, for the Lord has given comfort to his people, and will have mercy on his crushed ones. But Zion said, The Lord has given me up, I have gone from his memory. Will a woman give up the child at her breast, will she be without pity for the fruit of her body? yes, these may, but I will not let you go out of my memory. See, your name is marked on my hands; your walls are ever before me."
+    },
+    "luke_2_15_19": {
+      "ref": "Luke 2:15–19",
+      "text": "And when the angels had gone away from them into heaven, the keepers of the sheep said to one another, Let us go now to Beth-lehem, and see this thing which has come about, which the Lord has made clear to us. And they came quickly, and saw Mary and Joseph, and the child in the place where the cattle had their food. And when they saw it, they gave them an account of the things which had been said to them about the child. And all those to whose ears it came were full of wonder at the things said by the keepers of the sheep. But Mary kept all these words in her heart, and gave much thought to them."
+    },
+    "ps_121_1_8": {
+      "ref": "Psalm 121:1–8",
+      "text": "My eyes are lifted up to the hills: O where will my help come from? Your help comes from the Lord, who made heaven and earth. May he not let your foot be moved: no need of sleep has he who keeps you. See, the eyes of Israel's keeper will not be shut in sleep. The Lord is your keeper; the Lord is your shade on your right hand. You will not be touched by the sun in the day, or by the moon at night. The Lord will keep you safe from all evil; he will take care of your soul. The Lord will keep watch over your going out and your coming in, from this time and for ever."
+    },
+    "isa_66_12_13": {
+      "ref": "Isaiah 66:12–13",
+      "text": "For the Lord says, See, I will make her peace like a river, and the glory of the nations like an overflowing stream, and she will take her children in her arms, gently caring for them on her knees. As to one who is comforted by his mother, so will I give you comfort: and you will be comforted in Jerusalem."
+    },
+    "lam_3_22_24": {
+      "ref": "Lamentations 3:22–24",
+      "text": "It is through the Lord's love that we have not come to destruction, because his mercies have no limit. They are new every morning; great is your good faith. I said to myself, The Lord is my heritage; and because of this I will have hope in him."
+    },
+    "ecc_3_1_8": {
+      "ref": "Ecclesiastes 3:1–8",
+      "text": "For everything there is a fixed time, and a time for every business under the sun. A time for birth and a time for death; a time for planting and a time for uprooting; A time to put to death and a time to make well; a time for pulling down and a time for building up; A time for weeping and a time for laughing; a time for sorrow and a time for dancing; A time to take stones away and a time to get stones together; a time for kissing and a time to keep from kissing; A time for search and a time for loss; a time to keep and a time to give away; A time for undoing and a time for stitching; a time for keeping quiet and a time for talk; A time for love and a time for hate; a time for war and a time for peace."
+    },
+    "isa_46_3_4": {
+      "ref": "Isaiah 46:3–4",
+      "text": "Give ear to me, O family of Jacob, and all the rest of the people of Israel, who have been supported by me from their birth, and have been my care from their earliest days: Even when you are old I will be the same, and when you are grey-haired I will take care of you: I will still be responsible for what I made; yes, I will take you and keep you safe."
+    },
+    "ps_92_12_15": {
+      "ref": "Psalm 92:12–15",
+      "text": "The good man will be like a tall tree in his strength; his growth will be as the wide-stretching trees of Lebanon. Those who are planted in the house of the Lord will come up tall and strong in his gardens. They will give fruit even when they are old; they will be fertile and full of growth; For a sign that the Lord is upright; he is my Rock, there is no deceit in him."
+    },
+    "isa_43_18_19": {
+      "ref": "Isaiah 43:18–19",
+      "text": "Give no thought to the things which are past; let the early times go out of your minds. See, I am doing a new thing; now it is starting; will you not take note of it? I will even make a way in the waste land, and rivers in the dry country."
+    }
+  }
+}
